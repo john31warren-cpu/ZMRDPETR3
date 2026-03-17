@@ -1,0 +1,8 @@
+-- order-designs bucket: persistent storage for order design files.
+-- Designy se při dokončení objednávky kopírují z design-previews do order-designs.
+-- C2O API dostává URL z order-designs (trvalé); cleanup maže jen design-previews.
+--
+-- Bucket se vytváří automaticky při prvním copy v lib/c2o/orders.ts.
+-- Nebo ručně: Supabase Dashboard → Storage → New bucket → order-designs, public read.
+--
+-- Struktura: order-designs/{stripe_session_id}/{line_id}-slot1.png, ...slot2.png, ...slot3.png

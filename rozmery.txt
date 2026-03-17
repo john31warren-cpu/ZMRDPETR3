@@ -1,0 +1,211 @@
+# Fruit Of The Loom Premium 100% Cotton Pique Polo
+
+right sleeve (1): 40.82%, 27.63%, 11.70%
+bottom back (12): 33.82%, 61.50%, 32.50%
+bottom right (2): 32.82%, 83.30%, 11.70%
+right chest (3): 31.50%, 27.50%, 13.00%
+centre chest (4): 33.42%, 27.08%, 32.50%
+left chest (5): 55.50%, 27.50%, 13.00%
+bottom left (6): 55.48%, 83.30%, 11.70%
+shoulder blades (65): 30.90%, 16.67%, 39.00%
+left sleeve (7): 47.48%, 27.63%, 11.70%
+centre back (8): 34.15%, 17.75%, 32.50%
+top back (9): 34.15%, 8.00%, 32.50%
+
+
+# Fruit of the Loom Mens Polycotton Polo Shirt, Regatta Men's Pro 50_50 Pique Polo Shirt
+
+right sleeve (1): 43.48%, 29.97%, 11.70%
+bottom back (12): 33.88%, 59.50%, 32.50%
+bottom right (2): 30.55%, 81.63%, 11.70%
+right chest (3): 31.50%, 27.50%, 13.00%
+centre chest (4): 33.42%, 30.42%, 32.50%
+left chest (5): 55.50%, 27.50%, 13.00%
+bottom left (6): 57.35%, 81.63%, 11.70%
+shoulder blades (65): 30.90%, 20.00%, 39.00%
+left sleeve (7): 44.82%, 26.63%, 11.70%
+centre back (8): 34.15%, 23.75%, 32.50%
+top back (9): 34.15%, 13.33%, 32.50%
+
+
+# Pro RTX Long Sleeve Polo
+
+right sleeve (1): 42.75%, 28.30%, 11.70%
+bottom back (12): 32.88%, 57.50%, 32.50%
+bottom right (2): 34.15%, 81.63%, 11.70%
+right chest (3): 31.50%, 27.50%, 13.00%
+left chest (5): 55.50%, 27.50%, 13.00%
+left sleeve (7): 45.48%, 28.30%, 11.70%
+centre back (8): 33.15%, 17.75%, 32.50%
+top back (9): 32.75%, 16.67%, 32.50%
+
+
+# Pro RTX Polo Shirt
+
+right sleeve (1): 38.82%, 28.30%, 11.70%
+bottom back (12): 33.48%, 59.50%, 32.50%
+bottom right (2): 30.15%, 81.63%, 11.70%
+right chest (3): 31.50%, 27.50%, 13.00%
+centre chest (4): 33.42%, 30.42%, 32.50%
+left chest (5): 55.50%, 27.50%, 13.00%
+shoulder blades (65): 30.90%, 23.33%, 39.00%
+left sleeve (7): 46.82%, 28.30%, 11.70%
+centre back (8): 34.15%, 30.42%, 32.50%
+top back (9): 34.15%, 13.33%, 32.50%
+
+
+# Russell Ladies Pique Polo, Uneek Polo Shirt Ladies
+
+right sleeve (1): 38.83%, 26.00%, 9.00%
+right chest (3): 34.33%, 29.00%, 10.00%
+centre chest (4): 37.90%, 34.17%, 25.00%
+left chest (5): 54.17%, 27.50%, 13.00%
+shoulder blades (65): 35.40%, 20.00%, 30.00%
+left sleeve (7): 52.17%, 26.00%, 9.00%
+centre back (8): 37.63%, 27.50%, 25.00%
+top back (9): 37.90%, 13.33%, 25.00%
+
+
+# Russell Pique Polo Shirt
+
+right sleeve (1): 38.82%, 23.30%, 11.70%
+right chest (3): 30.17%, 27.50%, 13.00%
+centre chest (4): 33.75%, 30.42%, 32.50%
+left chest (5): 56.83%, 27.50%, 13.00%
+shoulder blades (65): 30.90%, 23.33%, 39.00%
+left sleeve (7): 46.82%, 23.30%, 11.70%
+centre back (8): 34.15%, 30.42%, 32.50%
+top back (9): 34.15%, 16.67%, 32.50%
+
+
+# Russell Polo Sweatshirt
+
+right sleeve (1): 42.75%, 28.30%, 11.70%
+bottom back (12): 32.88%, 57.50%, 32.50%
+bottom right (2): 34.15%, 81.63%, 11.70%
+right chest (3): 31.50%, 27.50%, 13.00%
+centre chest (4): 34.15%, 28.75%, 32.50%
+left chest (5): 55.50%, 27.50%, 13.00%
+bottom left (6): 56.15%, 81.63%, 11.70%
+left sleeve (7): 45.48%, 28.30%, 11.70%
+centre back (8): 33.15%, 17.75%, 32.50%
+top back (9): 32.75%, 16.67%, 32.50%
+
+
+# Uneek Long Sleeve Pique Polo
+
+right sleeve (1): 42.75%, 28.30%, 11.70%
+right chest (3): 31.50%, 27.50%, 13.00%
+centre chest (4): 34.15%, 28.75%, 32.50%
+left chest (5): 55.50%, 27.50%, 13.00%
+left sleeve (7): 45.48%, 28.30%, 11.70%
+centre back (8): 33.15%, 17.75%, 32.50%
+top back (9): 32.75%, 16.67%, 32.50%
+
+
+# Uneek Polo Shirt Classic Pique
+
+right sleeve (1): 45.17%, 27.67%, 9.00%
+bottom back (12): 36.92%, 53.83%, 27.50%
+bottom right (2): 33.83%, 79.33%, 9.00%
+right chest (3): 32.33%, 29.00%, 10.00%
+centre chest (4): 37.17%, 32.17%, 25.00%
+left chest (5): 57.00%, 29.00%, 10.00%
+bottom left (6): 58.83%, 79.33%, 9.00%
+shoulder blades (65): 33.90%, 20.00%, 33.00%
+left sleeve (7): 45.83%, 27.67%, 9.00%
+centre back (8): 36.65%, 21.58%, 27.50%
+top back (9): 36.65%, 18.67%, 27.50%
+
+
+# Uneek Polo Shirt Jersey
+
+right sleeve (1): 38.82%, 23.30%, 11.70%
+bottom back (12): 33.48%, 59.50%, 32.50%
+bottom right (2): 30.15%, 81.63%, 11.70%
+right chest (3): 30.17%, 27.50%, 13.00%
+centre chest (4): 33.75%, 30.42%, 32.50%
+left chest (5): 56.83%, 27.50%, 13.00%
+bottom left (6): 58.15%, 81.63%, 11.70%
+shoulder blades (65): 30.90%, 23.33%, 39.00%
+left sleeve (7): 46.82%, 23.30%, 11.70%
+centre back (8): 34.15%, 30.42%, 32.50%
+top back (9): 34.15%, 16.67%, 32.50%
+left collar tip (59): 59.40%, 6.77%, 5.20%
+right collar tip (60): 35.40%, 6.77%, 5.20%
+
+
+# Fruit of the Loom Long Sleeve Pique Polo Shirt
+
+right sleeve (1): 42.75%, 28.30%, 11.70%
+bottom back (12): 32.88%, 57.50%, 32.50%
+right chest (3): 31.50%, 27.50%, 13.00%
+centre chest (4): 34.15%, 28.75%, 32.50%
+left chest (5): 55.50%, 27.50%, 13.00%
+bottom left (6): 56.15%, 81.63%, 11.70%
+left sleeve (7): 45.48%, 28.30%, 11.70%
+centre back (8): 33.15%, 17.75%, 32.50%
+top back (9): 32.75%, 16.67%, 32.50%
+
+
+# Premier Contrast Coolchecker Polo Shirt
+
+right sleeve (1): 45.17%, 26.00%, 9.00%
+bottom back (12): 38.97%, 68.33%, 25.00%
+right chest (3): 33.00%, 29.00%, 10.00%
+left chest (5): 57.00%, 29.00%, 10.00%
+shoulder blades (65): 35.40%, 20.00%, 30.00%
+left sleeve (7): 45.97%, 26.00%, 9.00%
+centre back (8): 37.50%, 27.50%, 25.00%
+top back (9): 39.57%, 13.33%, 25.00%
+
+
+# Premier Coolchecker Pique Polo
+
+right sleeve (1): 38.82%, 23.30%, 11.70%
+bottom back (12): 33.48%, 59.50%, 32.50%
+right chest (3): 30.17%, 27.50%, 13.00%
+centre chest (4): 33.75%, 30.42%, 32.50%
+left chest (5): 56.83%, 27.50%, 13.00%
+shoulder blades (65): 30.90%, 23.33%, 39.00%
+left sleeve (7): 46.82%, 23.30%, 11.70%
+centre back (8): 34.15%, 30.42%, 32.50%
+top back (9): 34.15%, 16.67%, 32.50%
+
+
+# Premier Coolchecker Stud Pique Polo Shirt
+
+right sleeve (1): 38.82%, 23.30%, 11.70%
+bottom back (12): 33.48%, 59.50%, 32.50%
+bottom right (2): 30.15%, 81.63%, 11.70%
+right chest (3): 30.17%, 27.50%, 13.00%
+centre chest (4): 33.75%, 30.42%, 32.50%
+left chest (5): 56.83%, 27.50%, 13.00%
+bottom left (6): 58.15%, 81.63%, 11.70%
+shoulder blades (65): 30.90%, 23.33%, 39.00%
+left sleeve (7): 46.82%, 23.30%, 11.70%
+centre back (8): 34.15%, 30.42%, 32.50%
+top back (9): 34.15%, 16.67%, 32.50%
+
+
+# Premier Ladies Coolchecker Pique Polo
+
+right sleeve (1): 38.83%, 26.00%, 9.00%
+right chest (3): 34.33%, 29.00%, 10.00%
+centre chest (4): 37.90%, 34.17%, 25.00%
+left chest (5): 54.17%, 27.50%, 13.00%
+shoulder blades (65): 35.40%, 20.00%, 30.00%
+left sleeve (7): 52.17%, 26.00%, 9.00%
+centre back (8): 37.63%, 27.50%, 25.00%
+top back (9): 37.63%, 27.50%, 25.00%
+
+
+# Premier Women's Coolchecker Plus Pique Polo Shirt
+
+right sleeve (1): 38.83%, 26.00%, 9.00%
+right chest (3): 34.33%, 29.00%, 10.00%
+left chest (5): 54.17%, 27.50%, 13.00%
+shoulder blades (65): 35.40%, 20.00%, 30.00%
+left sleeve (7): 52.17%, 26.00%, 9.00%
+centre back (8): 37.63%, 27.50%, 25.00%
+top back (9): 37.90%, 13.33%, 25.00%

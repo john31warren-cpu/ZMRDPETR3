@@ -1,0 +1,267 @@
+# Trička – rozmery pozic pro editor
+
+## Jak vložit HTML pixely z C2O
+
+C2O preview používá container 250×250 px. Pro převod pixelů na procenta:
+  pixel / 250 × 100 = percent
+
+Příklady:
+  left: 82px  → 82/250  = 32.8%
+  top:  69px  → 69/250  = 27.6%
+  width: 81px → 81/250  = 32.4%
+
+Formát pro vložení (stejný jako rozmery.txt):
+  position name (code): xPercent%, yPercent%, widthPercent%
+
+Poznámka: heightPercent je obvykle stejný jako widthPercent (pro čtvercové oblasti).
+
+## Mapování pozic na view (front/back/left/right)
+
+front:  right chest (3), centre chest (4), left chest (5), bottom right (2), bottom left (6)
+back:   centre back (8), top back (9), bottom back (12), shoulder blades (65)
+left:   left sleeve (7)
+right:  right sleeve (1)
+
+---
+Vložte hodnoty pod každý produkt. Formát: position name (code): x%, y%, width%
+---
+
+
+# Gildan Men's Ring Spun, SoftStyle T-Shirt
+# slug: gildan-mens-ring-spun-softstyle-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 77.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+Bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 146.208px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 41.6667px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 146.75px; left: 84.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# Fruit of the Loom Original T-Shirt
+# slug: fruit-of-the-loom-original-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 208.25px; left: 75.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 44.375px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 208.25px; left: 145.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 153.75px; left: 82.7083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 69.0833px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 69.0833px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# Stanley Stella Unisex Creator 2.0 Iconic T-Shirt
+# slug: stanley-stella-unisex-creator-2-0-iconic-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 77.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 146.208px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 41.6667px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 146.75px; left: 84.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# Gildan Heavy Cotton Adult T-Shirt
+# slug: gildan-heavy-cotton-adult-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 77.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 146.208px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 41.6667px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 146.75px; left: 84.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# AWDis Cool T-Shirt
+# slug: awdis-cool-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 197.417px; left: 75.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 197.417px; left: 143.708px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 45px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 145.417px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 128.708px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 90.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# Fruit of the Loom Premium Heavyweight T-Shirt
+# slug: fruit-of-the-loom-premium-heavyweight-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 208.25px; left: 75.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 44.375px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 208.25px; left: 145.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 44.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 23.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 153.75px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 45.75px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 45.75px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# Anthem Organic Vegan T-Shirt
+# slug: anthem-organic-vegan-t-shirt
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 77.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 146.208px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 41.6667px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 146.75px; left: 84.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+
+
+
+# Bella Canvas Unisex Jersey Crew Neck Tee
+# slug: bella-canvas-unisex-jersey-crew-neck-tee
+
+bottom right
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 77.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 78.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+centre chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.2083px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+left chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 68.75px; left: 138.75px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 32.5px; pointer-events: none; user-select: none;"></div></div>
+bottom left
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 201.583px; left: 146.208px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+top chest
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 41.6667px; left: 83.5417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+centre back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 59.375px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+top back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 33.3333px; left: 85.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+bottom back
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 146.75px; left: 84.0417px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 81.25px; pointer-events: none; user-select: none;"></div></div>
+shoulder blades
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 50px; left: 77.25px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 97.5px; pointer-events: none; user-select: none;"></div></div>
+left sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 115.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+right sleeve
+<div data-testid="design" class="design_design__I--OM" style="position: absolute; top: 58.25px; left: 105.375px;" bis_skin_checked="1"><div bis_skin_checked="1"><img draggable="false" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' style='fill:%23000000;fill-opacity:0.2;stroke-width:2;stroke:%23ffffff;stroke-opacity:0.5;' /%3E%3C/svg%3E" alt="Placeholder" style="width: 29.25px; pointer-events: none; user-select: none;"></div></div>
+

@@ -1,0 +1,271 @@
+================================================================================
+                    CLOTHES2ORDER API – TECHNICKÁ DOKUMENTACE
+                    Přehledná reference pro integraci
+================================================================================
+
+
+================================================================================
+1. PŘEHLED A ZÁKLADY
+================================================================================
+
+API umožňuje odesílat objednávky elektronicky v reálném čase. Podporuje XML i JSON.
+Autentizace: API klíč (64 znaků) v těle požadavku. NIKDY nesdílet!
+
+Test mode: Header "Test-Mode": "true" – objednávky se nezpracují, jen validace.
+
+HTTP kódy:
+  200 = OK, objednávka přijata
+  400 = Chyba, objednávka NEBYLA přijata
+
+
+================================================================================
+2. ENDPOINTY – MUSÍ BÝT SPRÁVNĚ
+================================================================================
+
+Place Order (odeslat objednávku):
+  POST https://www.clothes2order.com/api/v1/orders
+
+Check Order Status (zjistit stav objednávky):
+  POST https://www.clothes2order.com/api/v1/orders/fetch
+
+
+================================================================================
+3. HTTP HEADERS – CO POSÍLAT
+================================================================================
+
+Pro JSON:
+  Content-Type: application/json
+  Accept: application/json
+
+Pro test mode (volitelně):
+  Test-Mode: true
+
+
+================================================================================
+4. PLACE ORDER – STRUKTURA PAYLOADU (JSON)
+================================================================================
+
+{
+  "api_key": "Váš 64-znakový API klíč",
+  "order": {
+    "order_id": "Váš interní ID objednávky",
+    "order_notes": "Poznámky (volitelné)",
+    "delivery_method": "standard" | "4day" | "express"
+  },
+  "customer": {
+    "name": "Jméno zákazníka",
+    "email": "email@example.com",
+    "telephone": "0161123456",
+    "taxId": "Daňové ID – POVINNÉ pro některé země!"
+  },
+  "address": {
+    "delivery_name": "Jméno na adrese",
+    "company_name": "Firma (volitelné)",
+    "address_line_1": "Ulice a číslo",
+    "address_line_2": "Doplňková adresa (volitelné)",
+    "city": "Město",
+    "postcode": "PSČ",
+    "country": "United Kingdom",
+    "county": "State/Province – POVINNÉ pro USA, Kanadu, Austrálii!"
+  },
+  "products": {
+    "product": [
+      {
+        "sku": "594-117-15",
+        "quantity": "2",
+        "logos": {
+          "logo": [
+            {
+              "unique_id": "ID pro cache (volitelné)",
+              "file": "https://... plná URL k obrázku",
+              "position": "3",
+              "width": "8",
+              "type": "print" | "print_1colour" | "embroidery"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+
+
+================================================================================
+5. POVINNÁ A VOLITELNÁ POLE – KONTROLNÍ SEZNAM
+================================================================================
+
+ORDER
+  ✓ order_id        POVINNÉ – vaše ID objednávky
+  ✓ delivery_method POVINNÉ – standard | 4day | express
+  - order_notes     volitelné
+  - is_blank        volitelné – "yes" pro objednávky bez potisku
+  - individual_bags volitelné – "yes" pro individuální sáčky
+
+CUSTOMER
+  ✓ name            POVINNÉ
+  ✓ email           POVINNÉ
+  ✓ telephone       POVINNÉ
+  ! taxId           POVINNÉ pro některé země – bez něj objednávka "on hold"
+
+ADDRESS
+  ✓ address_line_1  POVINNÉ
+  ✓ city            POVINNÉ
+  ✓ postcode        POVINNÉ
+  ✓ country         POVINNÉ – plný název (United Kingdom, United States...)
+  ! county          POVINNÉ pro USA, Kanadu, Austrálii (state/province)
+  - delivery_name   volitelné (default: customer.name)
+  - company_name    volitelné
+  - address_line_2  volitelné
+
+PRODUCTS
+  ✓ sku             POVINNÉ – z data feedu
+  ✓ quantity        POVINNÉ
+
+LOGO (pro každou customizaci)
+  ✓ file            POVINNÉ – plná URL k obrázku (musí být veřejně dostupná)
+  ✓ position        POVINNÉ – kód pozice (1–19)
+  ✓ type            POVINNÉ – "print" | "print_1colour" | "embroidery"
+  ✓ width           POVINNÉ – šířka v cm
+  - unique_id       volitelné – pro cache, šetří setup fee při opakování
+
+
+================================================================================
+6. ODPOVĚĎ NA PLACE ORDER – KDE BRÁT C2O ORDER ID
+================================================================================
+
+DŮLEŽITÉ: C2O order_id je uvnitř order_details, NE v rootu!
+
+{
+  "status": { "code": "OK", "msg": "..." },
+  "order_details": {
+    "order_id": "999000",        <-- TOTO je C2O order ID! Uložit do DB.
+    "net_order_value": "26.06",
+    "gross_order_value": "31.27",
+    "est_dispatch_date": "13/11/2013"
+  },
+  "warnings": { "warning": [...] }
+}
+
+→ Vždy brát: response.order_details.order_id
+
+
+================================================================================
+7. CHECK ORDER STATUS – REQUEST
+================================================================================
+
+POST https://www.clothes2order.com/api/v1/orders/fetch
+
+{
+  "api_key": "váš klíč",
+  "order": {
+    "your_order_id": "VÁŠ_ID"     NEBO
+    "c2o_order_id": "999000"      (alespoň jedno)
+  }
+}
+
+
+================================================================================
+8. CHECK ORDER STATUS – RESPONSE
+================================================================================
+
+order_details:
+  - c2o_order_id     C2O číslo objednávky
+  - your_order_id    Vaše ID
+  - order_status     "Processing Order" | "Dispatched" | "On Hold"
+  - tracking_link    URL trackingu (když Dispatched)
+  - shipped_by       Přepravce (když Dispatched)
+  - progress_images  Pole URL fotek z výroby
+
+Doporučení: Cache 24h. Po "Dispatched" už nevolat.
+
+
+================================================================================
+9. POZICE (POSITION CODES) – KDE TISKNOUT/VYŠÍVAT
+================================================================================
+
+Kód | Pozice                    | Max šířka tisk | Max šířka výšivka
+----|---------------------------|----------------|------------------
+ 1  | Right Sleeve              | 10 cm          | 25 cm
+ 2  | Bottom Right              | 12 cm          | 25 cm
+ 3  | Right Chest               | 12 cm          | 25 cm
+ 4  | Centre Chest              | 30 cm          | 25 cm
+ 5  | Left Chest                | 12 cm          | 25 cm
+ 6  | Bottom Left               | 12 cm          | 25 cm
+ 7  | Left Sleeve               | 10 cm          | 25 cm
+ 8  | Centre Back               | 30 cm          | 25 cm
+ 9  | Top Back                  | 30 cm          | 25 cm
+11  | Front of Hat              | 10 cm          | 25 cm
+12  | Bottom Back               | 30 cm          | 25 cm
+13  | Front of Bag              | 30 cm          | 25 cm
+14  | Centre Tea Towel          | 30 cm          | 25 cm
+15  | Left Pocket               | 12 cm          | 25 cm
+16  | Right Pocket              | 12 cm          | 25 cm
+17  | Top Chest                 | 30 cm          | 25 cm
+18  | Inside Back (labels)       | 12 cm          | – (jen print_1colour)
+19  | Front of Tie              | 5 cm           | 25 cm
+
+Max tisk: 30 cm. Max výšivka: 25 cm (API automaticky zmenší).
+
+
+================================================================================
+10. TYPY CUSTOMIZACE (logo.type)
+================================================================================
+
+  print         = vícebarevný tisk
+  print_1colour = jednobarevný tisk
+  embroidery    = výšivka
+
+Každý SKU má v data feedu "Allowed Customisations" – např. "print;print_1colour;embroidery".
+Posílat jen typy, které SKU povoluje.
+
+
+================================================================================
+11. DATA FEEDS (CSV)
+================================================================================
+
+Stock and Product Information Feed
+  - Aktualizace: každých 30 min
+  - Sloupce: Product Name, Category, Colour, Size, SKU, In Stock, Approx Stock Level,
+             Image URL, Allowed Customisations, Allowed Positions
+  - SKU = klíč pro objednávku
+
+Pricing Feed
+  - Sloupce: SKU, Price, VAT Rate
+  - Speciální řádky: "Printing Application", "Embroidery Application"
+  - Ceny v GBP bez DPH
+
+Position Code Feed
+  - Pozice + max šířky
+
+Delivery Destinations Feed
+  - Destinace + ceny dopravy
+
+
+================================================================================
+12. KRITICKÉ POŽADAVKY NA ADRESU
+================================================================================
+
+USA, Kanada, Austrálie:
+  → POVINNÉ pole county (state/province). Bez něj zpoždění objednávky!
+
+Irsko:
+  → Platný Eircode (7 znaků). Validace: https://www.eircode.ie/
+
+Země:
+  → Použít plný název (United Kingdom, United States...), ne jen ISO kód.
+
+
+================================================================================
+13. DALŠÍ POZNÁMKY
+================================================================================
+
+- Logo file: Musí být veřejná URL. C2O si obrázek stáhne.
+- Blank objednávky: Přidat order.is_blank = "yes", nemíchat s customizovanými.
+- Inside back neck (pozice 18): Jen print_1colour, max 12 cm, 1x na objednávku.
+- Express: Jen pro UK.
+- Všechny ceny v GBP.
+
+
+================================================================================
+                              KONEC DOKUMENTACE
+================================================================================

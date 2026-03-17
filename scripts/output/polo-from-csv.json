@@ -1,0 +1,5703 @@
+{
+  "fruit-of-the-loom-long-sleeve-pique-polo-shirt": {
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "sku": "1975-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "1975-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "1975-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "1975-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "1975-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "1975-29-11"
+      },
+      {
+        "size": "S",
+        "sku": "1975-454-11"
+      },
+      {
+        "size": "M",
+        "sku": "1975-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "1975-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "1975-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "1975-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "1975-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "1975-29-12"
+      },
+      {
+        "size": "M",
+        "sku": "1975-454-12"
+      },
+      {
+        "size": "L",
+        "sku": "1975-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "1975-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "1975-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "1975-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "1975-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "1975-29-13"
+      },
+      {
+        "size": "L",
+        "sku": "1975-454-13"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-29-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1975-454-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-4-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-29-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1975-454-15"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-1-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-2-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-3-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-4-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-5-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-29-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1975-454-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/7/f/4/97f445e4bbae04b0668663a255aff1ae2e7fa3db_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_White_1975_292/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_White_1975_292.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/1/5/b/b15b9c8a6b025359c64e31d6485b157443bd181c_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Black_1975_278/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Black_1975_278.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/1/7/5/817559de8b290cc8b94159866229edc169de88cc_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Red_1975_831/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Red_1975_831.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/5/2/b/052b01e5c927c5a46f199737195a1da63cfe9714_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Royal_1975_401/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Royal_1975_401.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/a/f/e/dafe220c5e5b5770f6dd0e83dbcd793c38928aac_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Navy_1975_673/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Navy_1975_673.jpg"
+      },
+      {
+        "name": "Forest Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/5/e/c/f5ec41be5052427dbf6a575d47a5cf71edf2b929_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Forest_Green_1975_999/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Forest_Green_1975_999.jpg"
+      },
+      {
+        "name": "Deep Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/2/1/f/021f936ca3037756c704f3ce246fc576c7f9a5ed_Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Deep_Navy_1208_655/Fruit_of_the_Loom_Long_Sleeve_Pique_Polo_Shirt_Deep_Navy_1208_655.png"
+      }
+    ]
+  },
+  "fruit-of-the-loom-mens-polycotton-polo-shirt": {
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "sku": "28-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-6-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-26-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-28-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-48-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-59-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-64-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-409-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-238-11"
+      },
+      {
+        "size": "S",
+        "sku": "28-1312-11"
+      },
+      {
+        "size": "M",
+        "sku": "28-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-6-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-26-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-28-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-48-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-59-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-64-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-409-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-238-12"
+      },
+      {
+        "size": "M",
+        "sku": "28-1312-12"
+      },
+      {
+        "size": "L",
+        "sku": "28-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-6-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-26-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-28-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-48-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-59-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-64-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-409-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-238-13"
+      },
+      {
+        "size": "L",
+        "sku": "28-1312-13"
+      },
+      {
+        "size": "XL",
+        "sku": "28-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-6-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-26-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-28-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-48-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-59-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-64-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-409-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-238-14"
+      },
+      {
+        "size": "XL",
+        "sku": "28-1312-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-4-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-6-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-7-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-26-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-28-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-48-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-59-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-64-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-409-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-238-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "28-1312-15"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-1-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-2-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-3-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-4-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-5-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-6-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-7-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-26-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-27-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-28-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-48-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-59-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-64-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-409-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-238-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "28-1312-320"
+      },
+      {
+        "size": "4XL",
+        "sku": "28-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "28-7-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "28-5-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "28-1-178"
+      },
+      {
+        "size": "5XL",
+        "sku": "28-2-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "28-7-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "28-5-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "28-1-322"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/7/d/e/e7de59b1d0b9252bfa7d8f089db419b43ada16d2_63402_white_480x840_228_474/63402_white_480x840_228_474.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/f/5/1/5f5143d5f6763fc4c7c76c5a1ef31f5e8ad271eb_63402_1black_480x480_228_534/63402_1black_480x480_228_534.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/9/6/f/896f9a20fa4bece56b4571d9650973511c7d324b_63402_red_480x480_228_595/63402_red_480x480_228_595.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/6/2/7/762715c5b14b28a5fa0ea427f79dc50875de43d5_63402_royal_480x480_228_944/63402_royal_480x480_228_944.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/c/5/6/fc56d2118d6e43fd0c472a57672fda3735a93882_63402_navy_480x480_228_796/63402_navy_480x480_228_796.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/5/5/8/4558a66c84ab63470db50ad3b54173b96a4b4598_63402_burgundy_480x480_228_199/63402_burgundy_480x480_228_199.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/5/5/6/c5565942a79965a348f22e77533147ea750165e2_63402_heather_480x480_228_985/63402_heather_480x480_228_985.jpg"
+      },
+      {
+        "name": "Light Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/5/1/b/051b1c93575fc44c8be123b227134b335d104f0f_63402_sky_480x480_228_517/63402_sky_480x480_228_517.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/d/5/3/4d5380fb66de361f8f7e34204b78535bf825940b_63402_bottle_480x480_228_752/63402_bottle_480x480_228_752.jpg"
+      },
+      {
+        "name": "Sunflower",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/7/f/8/57f8347314b5c101174923c6ed06caa60c200d47_63402_yellow_480x840_228_895/63402_yellow_480x840_228_895.jpg"
+      },
+      {
+        "name": "Orange",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/0/c/c/f0cc16e68933c91129ad8a81daaaec98ebd239b0_63402_orange_480x480_228_731/63402_orange_480x480_228_731.jpg"
+      },
+      {
+        "name": "Kelly Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/5/d/2/45d24c5a72caf29cc3b21af3403c189473a4b586_63402_kelly_480x480_228_176/63402_kelly_480x480_228_176.jpg"
+      },
+      {
+        "name": "Purple",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/2/3/d/223dc3b304a91bb0674c063e05cd76daae27b646_FOTL_PolyCotton__Polo_purple/FOTL_PolyCotton__Polo_purple.jpg"
+      },
+      {
+        "name": "Emerald Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/8/2/d/382de3edd7893a2ba559b48f0f794b9c301e356a_Fruit_of_the_Loom_Mens_Polycotton_Polo_Shirt_183_410/Fruit_of_the_Loom_Mens_Polycotton_Polo_Shirt_183_410.jpg"
+      },
+      {
+        "name": "Dark Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/4/2/3/2423925aa0907b79881b06e44f087db3de126b22_63402_deep_20navy_480x480_228_134/63402_deep_20navy_480x480_228_134.jpg"
+      },
+      {
+        "name": "Dark Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/5/2/a/752a56438b69904325cc3b27af134faed5e3ebf4_63402_dark_20heather_480x480_228_279/63402_dark_20heather_480x480_228_279.jpg"
+      }
+    ]
+  },
+  "fruit-of-the-loom-premium-100-cotton-pique-polo": {
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "sku": "658-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-6-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-28-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-48-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-138-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-275-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-360-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-454-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-440-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-59-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-113-11"
+      },
+      {
+        "size": "S",
+        "sku": "658-985-11"
+      },
+      {
+        "size": "M",
+        "sku": "658-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-6-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-28-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-48-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-138-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-275-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-360-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-454-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-440-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-59-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-113-12"
+      },
+      {
+        "size": "M",
+        "sku": "658-985-12"
+      },
+      {
+        "size": "L",
+        "sku": "658-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-6-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-28-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-48-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-138-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-275-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-360-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-454-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-440-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-59-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-113-13"
+      },
+      {
+        "size": "L",
+        "sku": "658-985-13"
+      },
+      {
+        "size": "XL",
+        "sku": "658-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-6-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-28-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-48-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-138-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-275-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-360-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-454-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-440-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-59-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-113-14"
+      },
+      {
+        "size": "XL",
+        "sku": "658-985-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-6-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-7-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-28-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-48-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-138-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-275-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-360-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-454-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-440-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-59-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-113-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "658-985-15"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-1-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-2-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-3-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-5-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-6-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-7-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-27-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-28-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-48-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-138-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-275-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-360-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-454-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-440-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-59-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-113-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "658-985-320"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/e/7/8/9e7868741a977f53788c76bd5bc1c4c71694c454_63218_white_480x480_630_135/63218_white_480x480_630_135.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/b/0/e/eb0ea912beb7638c74fa1c819d37cdf4b82b8231_63218_black_480x480_630_302/63218_black_480x480_630_302.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/f/f/6/bff6a4825de0e1090b2d357196da70a74cbdc108_63218_red_480x480_630_691/63218_red_480x480_630_691.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/4/7/6/e47605e98f85c9d002d7511ee886b1e8cf7ddb1e_63218_navy_480x480_630_821/63218_navy_480x480_630_821.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/d/e/0/9de0a7676a9488a44227f2cfa27b9f9be00f8b25_63218_burgundy_480x480_630_709/63218_burgundy_480x480_630_709.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/4/a/2/84a28b65fd756a9c40b15646fd7e3e656f1e0882_63218_heather_480x480_630_751/63218_heather_480x480_630_751.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/c/a/5/6ca53c3ae8383c700408b339f5a3d43df067c885_63218_bottle_480x480_630_675/63218_bottle_480x480_630_675.jpg"
+      },
+      {
+        "name": "Sunflower",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/f/e/0/3fe02d28dc9f07e16b2feba3723e7fb503d73c6b_63218_sunflower_480x480_630_590/63218_sunflower_480x480_630_590.jpg"
+      },
+      {
+        "name": "Orange",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/6/3/e/563e93182f2986f70c198061b39affdf46893e21_63218_orange_480x480_630_925/63218_orange_480x480_630_925.jpg"
+      },
+      {
+        "name": "Azure",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/1/5/e/4/15e4e3cd1e023bde6347ebe85187165b95298404_63218_azure_480x480_630_638/63218_azure_480x480_630_638.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/a/6/d/2a6d3abb7a4d1eed4a2d731e1faafd66f888b30b_63218_sky_480x480_630_791/63218_sky_480x480_630_791.jpg"
+      },
+      {
+        "name": "Light Graphite",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/e/3/8/5e38f4ac7dbdab69f288379d6dbab8cb168ff4e1_63218_light_20graphite_480x480_630_614/63218_light_20graphite_480x480_630_614.jpg"
+      },
+      {
+        "name": "Deep Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/7/0/2/c70274c63a62161dd4042530deca18c8e94a560f_63218_deep_20navy_480x480_630_757/63218_deep_20navy_480x480_630_757.jpg"
+      },
+      {
+        "name": "Royal Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/9/5/a/095a1a8fa38d0e055819b2afc2bfb6d8dadd97a3_63218_royal_480x480_630_147/63218_royal_480x480_630_147.jpg"
+      },
+      {
+        "name": "Kelly Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/8/4/7/b847a49d7f0e8674ab28e08c2fb0bd616aadf291_63218_kelly_480x480_630_327/63218_kelly_480x480_630_327.jpg"
+      },
+      {
+        "name": "Lime",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/3/3/8/33388efcc4872053cdd0f7aa9d0c6824f102bc3e_63218_lime_480x480_630_590/63218_lime_480x480_630_590.jpg"
+      },
+      {
+        "name": "Athletic Heather",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/9/4/0/f94064c937dbe45113b68acd7e4e281749de7671_ss255_athleticheather_ft_630_945/ss255_athleticheather_ft_630_945.jpg"
+      }
+    ]
+  },
+  "russell-ladies-pique-polo": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "4XL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "1330-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-23-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-32-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-229-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-275-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-432-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-937-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1330-431-10"
+      },
+      {
+        "size": "S",
+        "sku": "1330-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-23-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-32-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-229-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-275-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-432-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-937-11"
+      },
+      {
+        "size": "S",
+        "sku": "1330-431-11"
+      },
+      {
+        "size": "M",
+        "sku": "1330-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-23-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-32-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-229-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-275-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-432-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-937-12"
+      },
+      {
+        "size": "M",
+        "sku": "1330-431-12"
+      },
+      {
+        "size": "L",
+        "sku": "1330-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-23-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-32-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-229-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-275-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-432-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-937-13"
+      },
+      {
+        "size": "L",
+        "sku": "1330-431-13"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-23-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-32-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-229-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-275-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-432-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-937-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1330-431-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-23-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-32-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-229-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-275-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-432-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-937-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1330-431-15"
+      },
+      {
+        "size": "4XL",
+        "sku": "1330-23-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "1330-27-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "1330-229-321"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1330-23-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1330-27-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1330-229-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/1/d/0/e/1d0eb0aad941208571795bc74acb83e60e156130_539f_20whi_20front_480x480_1036_860/539f_20whi_20front_480x480_1036_860.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/4/5/2/f45272664bcdc95e67147e675dc9d9c993629a6d_539f_20blk_20front_480x480_1036_498/539f_20blk_20front_480x480_1036_498.jpg"
+      },
+      {
+        "name": "French Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/9/1/2/691292d9cac4a49c6b89df18d9094daec8b50970_539f_20fna_20front_480x480_1036_131/539f_20fna_20front_480x480_1036_131.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/d/4/d/dd4d72ba78f48fb9617c079afe0371859e81b602_539f_20bot_20front_480x480_1036_155/539f_20bot_20front_480x480_1036_155.jpg"
+      },
+      {
+        "name": "Classic Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/b/4/4/7b447093386376f1cf8960fa067b3aa86def7f9f_539f_20csr_20front_480x480_1036_338/539f_20csr_20front_480x480_1036_338.jpg"
+      },
+      {
+        "name": "Bright Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/a/2/c/8/a2c863e4e1b35c4e57c2032f51ab5f542afaf3fc_539f_20bro_20front_480x480_1036_663/539f_20bro_20front_480x480_1036_663.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/2/a/6/92a6ce775cadddecadcc31f928d0c6fb05babb6c_539f_20sky_20front_480x480_1036_398/539f_20sky_20front_480x480_1036_398.jpg"
+      },
+      {
+        "name": "Bright Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/a/0/2/7a0265fbf256a712f0da0feb532d2db976cb2ffd_539f_20bre_20front_480x480_1036_322/539f_20bre_20front_480x480_1036_322.jpg"
+      },
+      {
+        "name": "Convoy Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/0/5/b/405b83830f345c30fb152ab8288eb4eb8b90cc54_convoy_20grey_20480x480_1036_162/convoy_20grey_20480x480_1036_162.jpg"
+      },
+      {
+        "name": "Light Oxford",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/6/4/b/264be9799ab89077154961af8ee5e58651b9d823_light_20oxford_20480x480_1036_244/light_20oxford_20480x480_1036_244.jpg"
+      }
+    ]
+  },
+  "russell-pique-polo-shirt": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "4XL",
+      "5XL",
+      "6XL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "1331-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-6-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-23-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-32-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-64-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-150-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-229-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-275-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-432-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-431-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1331-937-10"
+      },
+      {
+        "size": "S",
+        "sku": "1331-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-6-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-23-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-32-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-64-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-150-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-229-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-275-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-432-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-431-11"
+      },
+      {
+        "size": "S",
+        "sku": "1331-937-11"
+      },
+      {
+        "size": "M",
+        "sku": "1331-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-6-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-23-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-32-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-64-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-150-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-229-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-275-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-432-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-431-12"
+      },
+      {
+        "size": "M",
+        "sku": "1331-937-12"
+      },
+      {
+        "size": "L",
+        "sku": "1331-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-6-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-23-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-32-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-64-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-150-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-229-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-275-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-432-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-431-13"
+      },
+      {
+        "size": "L",
+        "sku": "1331-937-13"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-6-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-23-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-32-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-64-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-150-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-229-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-275-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-432-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-431-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1331-937-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-6-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-23-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-32-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-64-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-150-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-229-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-275-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-432-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-431-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "1331-937-15"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-1-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-23-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-27-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-32-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-229-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "1331-431-178"
+      },
+      {
+        "size": "5XL",
+        "sku": "1331-1-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "1331-2-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "1331-23-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "1331-229-322"
+      },
+      {
+        "size": "6XL",
+        "sku": "1331-1-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "1331-2-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "1331-23-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "1331-229-456"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-1-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-2-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-23-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-27-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-32-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-229-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "1331-431-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/2/d/5/52d56899979b33c2dd5b4668571d6312b104d044_539m_20whi_20front_480x480_1042_204/539m_20whi_20front_480x480_1042_204.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/4/5/c/245ca6fb9df47c5fbf7e777e4aa47e7c09eb3f76_539m_20blk_20front_480x480_1042_163/539m_20blk_20front_480x480_1042_163.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/f/8/7/bf877e9b826ded32d41848fa794079155e9d4829_539m_20bur_20front_480x480_1042_580/539m_20bur_20front_480x480_1042_580.jpg"
+      },
+      {
+        "name": "French Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/9/d/7/69d7b3f764da2a13a0d98f23fe65360e6a5540a8_539m_20fna_20front_480x480_1042_449/539m_20fna_20front_480x480_1042_449.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/4/8/2/c482b205e4bb9b5ba3a9f2b06e14089e171d4155_539m_20bot_20front_480x480_1042_200/539m_20bot_20front_480x480_1042_200.jpg"
+      },
+      {
+        "name": "Classic Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/8/c/5/48c51be55cc135c71f7ec2521cd672326e4d7dd9_539m_20csr_20front_480x480_1042_905/539m_20csr_20front_480x480_1042_905.jpg"
+      },
+      {
+        "name": "Purple",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/7/2/c/e72c522834c3ace65aa9a3404cd79842097bc522_539m_20pur_20front_480x480_1042_503/539m_20pur_20front_480x480_1042_503.jpg"
+      },
+      {
+        "name": "Yellow",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/b/e/9/dbe9dcdff5fb1394d125101c24a03c9420691d37_539m_20yel_20front_480x480_1042_161/539m_20yel_20front_480x480_1042_161.jpg"
+      },
+      {
+        "name": "Bright Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/a/1/b/8/a1b8fce35e72f63e3cfddd05e328f66b05b165c9_539m_20bro_20front_480x480_1042_351/539m_20bro_20front_480x480_1042_351.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/e/5/3/0e53c87ecb6e1d0d6dd706c8bd69c85c845f740b_539m_20sky_20front_480x480_1042_834/539m_20sky_20front_480x480_1042_834.jpg"
+      },
+      {
+        "name": "Bright Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/2/f/2/92f2927abad9dd500fbad5ea112fa2b118e7018c_539m_20bre_20front_480x408_1042_489/539m_20bre_20front_480x408_1042_489.jpg"
+      },
+      {
+        "name": "Light Oxford",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/2/8/2/b2822914cf6faeac343c25beb270cc855dc17739_539m_20lxf_20front_480x480_1042_575/539m_20lxf_20front_480x480_1042_575.jpg"
+      },
+      {
+        "name": "Convoy Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/1/d/d/31dda5454466b8dab2163f992781d6a6ed96dc1f_539m_20cvy_20front_480x480_1042_447/539m_20cvy_20front_480x480_1042_447.jpg"
+      }
+    ]
+  },
+  "russell-polo-sweatshirt": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "1989-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1989-23-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1989-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1989-229-10"
+      },
+      {
+        "size": "XS",
+        "sku": "1989-431-10"
+      },
+      {
+        "size": "S",
+        "sku": "1989-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "1989-23-11"
+      },
+      {
+        "size": "S",
+        "sku": "1989-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "1989-229-11"
+      },
+      {
+        "size": "S",
+        "sku": "1989-431-11"
+      },
+      {
+        "size": "M",
+        "sku": "1989-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "1989-23-12"
+      },
+      {
+        "size": "M",
+        "sku": "1989-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "1989-229-12"
+      },
+      {
+        "size": "M",
+        "sku": "1989-431-12"
+      },
+      {
+        "size": "L",
+        "sku": "1989-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "1989-23-13"
+      },
+      {
+        "size": "L",
+        "sku": "1989-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "1989-229-13"
+      },
+      {
+        "size": "L",
+        "sku": "1989-431-13"
+      },
+      {
+        "size": "XL",
+        "sku": "1989-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1989-23-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1989-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1989-229-14"
+      },
+      {
+        "size": "XL",
+        "sku": "1989-431-14"
+      },
+      {
+        "size": "2XL",
+        "sku": "1989-2-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "1989-23-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "1989-27-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "1989-229-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "1989-431-787"
+      },
+      {
+        "size": "3XL",
+        "sku": "1989-2-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "1989-23-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "1989-27-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "1989-229-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "1989-431-320"
+      },
+      {
+        "size": "4XL",
+        "sku": "1989-2-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "1989-23-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "1989-27-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "1989-229-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "1989-431-321"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/2/b/5/92b5f277139f666e06b346debe563ca50939a9f8_Russell_Polo_Sweatshirt_Black_1989_735/Russell_Polo_Sweatshirt_Black_1989_735.jpg"
+      },
+      {
+        "name": "French Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/c/7/c/fc7c17ca890def2a707d01e190997462edd5027b_Russell_Polo_Sweatshirt_French_Navy_1989_312/Russell_Polo_Sweatshirt_French_Navy_1989_312.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/7/5/8/27583e018d82d3e4939fc295fc9bfe026a3c1180_Russell_Polo_Sweatshirt_Bottle_Green_1989_214/Russell_Polo_Sweatshirt_Bottle_Green_1989_214.jpg"
+      },
+      {
+        "name": "Bright Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/5/8/d/b58df7fc7ae207ad88242807993703a5c6e16bf4_Russell_Polo_Sweatshirt_Bright_Royal_1989_961/Russell_Polo_Sweatshirt_Bright_Royal_1989_961.jpg"
+      },
+      {
+        "name": "Light Oxford",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/3/d/0/43d0ef3e20ea9afb3b06b209132f6e40330f9a45_Russell_Polo_Sweatshirt_Light_Oxford_1989_909/Russell_Polo_Sweatshirt_Light_Oxford_1989_909.jpg"
+      }
+    ]
+  },
+  "uneek-polo-shirt-classic-pique": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "4XL",
+      "5XL",
+      "6XL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "872-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-3-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-4-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-5-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-7-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-48-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-64-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-117-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-120-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-150-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-59-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-275-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-604-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-23-10"
+      },
+      {
+        "size": "XS",
+        "sku": "872-1346-10"
+      },
+      {
+        "size": "S",
+        "sku": "872-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-48-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-64-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-117-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-120-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-150-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-59-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-275-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-604-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-23-11"
+      },
+      {
+        "size": "S",
+        "sku": "872-1346-11"
+      },
+      {
+        "size": "M",
+        "sku": "872-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-48-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-64-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-117-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-120-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-150-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-59-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-275-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-604-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-23-12"
+      },
+      {
+        "size": "M",
+        "sku": "872-1346-12"
+      },
+      {
+        "size": "L",
+        "sku": "872-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-48-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-64-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-117-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-120-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-150-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-59-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-275-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-604-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-23-13"
+      },
+      {
+        "size": "L",
+        "sku": "872-1346-13"
+      },
+      {
+        "size": "XL",
+        "sku": "872-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-48-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-64-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-117-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-120-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-150-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-59-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-275-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-604-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-23-14"
+      },
+      {
+        "size": "XL",
+        "sku": "872-1346-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-4-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-7-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-48-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-64-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-117-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-120-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-150-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-59-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-275-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-604-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-23-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "872-1346-15"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-1-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-3-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-4-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-5-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-7-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-27-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-48-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-64-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-117-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-120-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-150-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-59-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-275-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-604-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-23-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "872-1346-178"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-2-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-27-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-7-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-5-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-4-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-1-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "872-23-322"
+      },
+      {
+        "size": "6XL",
+        "sku": "872-2-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "872-27-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "872-5-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "872-23-456"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-1-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-2-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-3-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-4-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-5-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-7-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-27-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-48-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-64-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-117-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-120-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-150-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-59-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-275-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-604-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-23-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "872-1346-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/5/2/7/d527214ae3a819e4f9888d44d7a88f0e2267814e_Uneek_Classic_Pique_Polo_White_690_774/Uneek_Classic_Pique_Polo_White_690_774.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/0/4/b/504bbec534d89ce8bf8951146eac9f80d38caec6_Uneek_Classic_Pique_Polo_Black_690_402/Uneek_Classic_Pique_Polo_Black_690_402.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/8/2/b/382bad33dfb2118bc9172b3b6bd510b03301673f_Uneek_Classic_Pique_Polo_Red_690_777/Uneek_Classic_Pique_Polo_Red_690_777.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/1/5/9/f/159fde6d29289548562c159e62b71c884c0a7349_Uneek_Classic_Pique_Polo_Royal_690_795/Uneek_Classic_Pique_Polo_Royal_690_795.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/0/0/3/c003b7a2e0d768810974fc3b158bcd3348c4884f_Uneek_Classic_Pique_Polo_Navy_690_776/Uneek_Classic_Pique_Polo_Navy_690_776.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/8/a/3/78a3df79220bf9390995ccb6468532b1a96382dd_Uneek_Classic_Pique_Polo_Heather_Grey_690_621/Uneek_Classic_Pique_Polo_Heather_Grey_690_621.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/e/7/5/ce75a984287a9207575cc15c916811ee4720c2e6_Uneek_Classic_Pique_Polo_Bottle_Green_690_619/Uneek_Classic_Pique_Polo_Bottle_Green_690_619.jpg"
+      },
+      {
+        "name": "Orange",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/8/1/8/681830d94e7a47a4ae42c922018b1e27f033db82_Uneek_Classic_Pique_Polo_Orange_690_619/Uneek_Classic_Pique_Polo_Orange_690_619.jpg"
+      },
+      {
+        "name": "Purple",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/5/3/5/b5353d7c0486b0d191bde72a87791ea62858553d_Uneek_Classic_Pique_Polo_Purple_690_547/Uneek_Classic_Pique_Polo_Purple_690_547.jpg"
+      },
+      {
+        "name": "Charcoal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/8/a/6/d8a6727eec302e8387183d4a30ed9fed17652a80_Uneek_Classic_Pique_Polo_Charcoal_690_999/Uneek_Classic_Pique_Polo_Charcoal_690_999.jpg"
+      },
+      {
+        "name": "Maroon",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/f/a/1/7fa1716399c9eba56495629b9e42e3bf62f70c66_Uneek_Classic_Pique_Polo_Maroon_690_691/Uneek_Classic_Pique_Polo_Maroon_690_691.jpg"
+      },
+      {
+        "name": "Yellow",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/7/c/3/b7c346d94a7ce359a071c20d5cbed5c6fd73ac0e_Uneek_Classic_Pique_Polo_Yellow_690_516/Uneek_Classic_Pique_Polo_Yellow_690_516.jpg"
+      },
+      {
+        "name": "Kelly Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/f/f/a/8ffa19d2b15108f4f93381681f0f6c142941582d_Uneek_Classic_Pique_Polo_Kelly_Green_690_912/Uneek_Classic_Pique_Polo_Kelly_Green_690_912.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/6/0/5/3605296c03793555305849e688fae43a702b6654_Uneek_Classic_Pique_Polo_Sky_Blue_690_889/Uneek_Classic_Pique_Polo_Sky_Blue_690_889.jpg"
+      },
+      {
+        "name": "Hot Pink",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/f/6/1/5f61ed350ba6e13d97b3cf41ab60fb570cb979b2_UC101_Hot_Pink/UC101_Hot_Pink.jpg"
+      },
+      {
+        "name": "French Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/1/3/f/b13ff6810d292f3bd1ad9f11954c40ab4f135f06_uc101_fn_h_690_990/uc101_fn_h_690_990.jpg"
+      },
+      {
+        "name": "Sapphire Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/1/c/4/9/1c49a86dddeb0bc68bc1465950f1ce1900dc2b8e_uc101_sp_h_690_243/uc101_sp_h_690_243.jpg"
+      }
+    ]
+  },
+  "uneek-polo-shirt-jersey": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "933-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-3-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-4-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-5-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-150-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-434-10"
+      },
+      {
+        "size": "XS",
+        "sku": "933-275-10"
+      },
+      {
+        "size": "S",
+        "sku": "933-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-150-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-434-11"
+      },
+      {
+        "size": "S",
+        "sku": "933-275-11"
+      },
+      {
+        "size": "M",
+        "sku": "933-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-150-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-434-12"
+      },
+      {
+        "size": "M",
+        "sku": "933-275-12"
+      },
+      {
+        "size": "L",
+        "sku": "933-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-150-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-434-13"
+      },
+      {
+        "size": "L",
+        "sku": "933-275-13"
+      },
+      {
+        "size": "XL",
+        "sku": "933-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-150-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-434-14"
+      },
+      {
+        "size": "XL",
+        "sku": "933-275-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-4-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-150-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-434-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "933-275-15"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-1-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-2-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-3-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-4-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-5-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-150-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-434-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "933-275-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/6/a/8/96a86b6467ecfacae9f7c790569288ed91442ef0_Uneek_Jersey_Polo_White_700_655/Uneek_Jersey_Polo_White_700_655.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/0/2/4/80249670e58b650b47199aba8e2a24ef5ea38140_Uneek_Jersey_Polo_Black_700_333/Uneek_Jersey_Polo_Black_700_333.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/4/3/e/243e35f7bc9f699e6f9d8395703b96bf67fd9337_Uneek_Jersey_Polo_Red_700_688/Uneek_Jersey_Polo_Red_700_688.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/9/3/d/593d858ed0d0528134d71737c305522bb2fbcad8_Uneek_Jersey_Polo_Royal_700_698/Uneek_Jersey_Polo_Royal_700_698.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/c/9/3/dc93d73e02a8232218e709b622722d4d305a93dd_Uneek_Jersey_Polo_Navy_700_905/Uneek_Jersey_Polo_Navy_700_905.jpg"
+      },
+      {
+        "name": "Yellow",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/1/8/9/7189009f3b5a222eac96887c8a0606eede0ff51d_Uneek_Jersey_Polo_Yellow_700_824/Uneek_Jersey_Polo_Yellow_700_824.jpg"
+      },
+      {
+        "name": "Pink",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/6/8/c/868c2a5190aebbb3341c3e726e57ed3c56692fec_Uneek_Jersey_Polo_Pink_700_841/Uneek_Jersey_Polo_Pink_700_841.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/3/a/1/63a1512d47e943de9970a0ce40dc3aa43ab8f9ac_Uneek_Jersey_Polo_Sky_Blue_700_230/Uneek_Jersey_Polo_Sky_Blue_700_230.jpg"
+      }
+    ]
+  },
+  "uneek-polo-shirt-ladies": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "4XL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "423-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-3-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-4-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-5-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-113-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-135-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-150-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-250-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-275-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-117-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-7-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-604-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-48-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-120-10"
+      },
+      {
+        "size": "XS",
+        "sku": "423-64-10"
+      },
+      {
+        "size": "S",
+        "sku": "423-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-113-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-135-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-150-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-250-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-275-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-117-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-604-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-48-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-120-11"
+      },
+      {
+        "size": "S",
+        "sku": "423-64-11"
+      },
+      {
+        "size": "M",
+        "sku": "423-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-113-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-135-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-150-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-250-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-275-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-117-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-604-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-48-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-120-12"
+      },
+      {
+        "size": "M",
+        "sku": "423-64-12"
+      },
+      {
+        "size": "L",
+        "sku": "423-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-113-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-135-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-150-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-250-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-275-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-117-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-604-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-48-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-120-13"
+      },
+      {
+        "size": "L",
+        "sku": "423-64-13"
+      },
+      {
+        "size": "XL",
+        "sku": "423-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-113-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-135-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-150-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-250-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-275-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-117-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-604-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-48-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-120-14"
+      },
+      {
+        "size": "XL",
+        "sku": "423-64-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-4-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-113-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-135-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-150-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-250-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-275-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-117-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-7-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-604-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-48-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-120-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "423-64-15"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-27-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-250-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-135-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-113-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-5-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-3-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-4-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-275-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-1-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-150-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-117-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-7-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-604-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-48-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-120-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "423-64-178"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-1-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-2-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-3-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-4-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-5-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-27-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-113-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-135-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-150-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-250-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-275-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-117-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-7-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-604-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-48-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-120-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "423-64-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/b/c/1/bbc1ea947f62a99e52e74bd1510b0299fffca169_Uneek_Ladies_Polo_Shirt_White_851_569/Uneek_Ladies_Polo_Shirt_White_851_569.jpg"
+      },
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/0/0/3/c003cd40de5c026bd116a1e27f63f47d8b8ded25_Uneek_Ladies_Polo_Shirt_Black_851_138/Uneek_Ladies_Polo_Shirt_Black_851_138.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/3/a/7/f3a7a2362e3e872074ab0fb7a62fb4227cacfd9f_Uneek_Ladies_Polo_Shirt_Red_851_918/Uneek_Ladies_Polo_Shirt_Red_851_918.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/0/9/f/f09f68a68f448768ab9d0a1404eb412bea2478e8_Uneek_Ladies_Polo_Shirt_Royal_851_419/Uneek_Ladies_Polo_Shirt_Royal_851_419.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/c/1/e/2c1e5be42fe6fdd085583715b0647e058f023624_Uneek_Ladies_Polo_Shirt_Navy_851_658/Uneek_Ladies_Polo_Shirt_Navy_851_658.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/d/7/2/0d72fc644a9d4e9fdea7dab113e50bba5241e93f_Uneek_Ladies_Polo_Shirt_Bottle_Green_851_965/Uneek_Ladies_Polo_Shirt_Bottle_Green_851_965.jpg"
+      },
+      {
+        "name": "Lime",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/1/2/b/312b4223d120f26af85989d4fbbdd205ccaaf606_Uneek_Ladies_Polo_Shirt_Lime_851_168/Uneek_Ladies_Polo_Shirt_Lime_851_168.jpg"
+      },
+      {
+        "name": "Lilac",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/c/e/6/bce6e610e136a4875157d40d4029eb305fc44075_Uneek_Ladies_Polo_Shirt_Lilac_851_817/Uneek_Ladies_Polo_Shirt_Lilac_851_817.jpg"
+      },
+      {
+        "name": "Yellow",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/f/d/e/6fde9f651f34063348c4004e48b72412e613865a_Uneek_Ladies_Polo_Shirt_Yellow_851_746/Uneek_Ladies_Polo_Shirt_Yellow_851_746.jpg"
+      },
+      {
+        "name": "Light Pink",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/8/9/8/e898cd7e23636754f2052c89d19df8b2fc434918_Uneek_Ladies_Polo_Shirt_Light_Pink_851_858/Uneek_Ladies_Polo_Shirt_Light_Pink_851_858.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/6/d/4/e6d4be7f353d348425aadad234075d3c901abbe3_Uneek_Ladies_Polo_Shirt_Sky_Blue_851_694/Uneek_Ladies_Polo_Shirt_Sky_Blue_851_694.jpg"
+      },
+      {
+        "name": "Charcoal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/f/4/f/0f4f4dd4cc304c11879728637363a94658933a66_uc106_ch_h_851_763/uc106_ch_h_851_763.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/0/b/b/b0bb742f4601383ad59860506282d8cc53f2ea8f_uc106_hg_h_851_881_851_844/uc106_hg_h_851_881_851_844.jpg"
+      },
+      {
+        "name": "Hot Pink",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/f/8/2/cf82faa3cd763d8912fe68ef3677f4d5ab0d3d8f_uc106_hp_h_851_572/uc106_hp_h_851_572.jpg"
+      },
+      {
+        "name": "Orange",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/3/7/2/c3724494ce67842bc624a2feb7add02deee7f266_uc106_or_h_851_651/uc106_or_h_851_651.jpg"
+      },
+      {
+        "name": "Maroon",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/2/1/4/32143207da820009debf7484ded16f6105585370_uc106_mr_h_851_997/uc106_mr_h_851_997.jpg"
+      },
+      {
+        "name": "Purple",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/9/4/d/894d646d7fc22ab9b4b361ad7faf32b5fbe98ea8_uc106_pr_h_851_589/uc106_pr_h_851_589.jpg"
+      }
+    ]
+  },
+  "uneek-long-sleeve-pique-polo": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "4XL",
+      "XXXL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "939-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-4-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-5-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-3-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-120-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-7-10"
+      },
+      {
+        "size": "XS",
+        "sku": "939-117-10"
+      },
+      {
+        "size": "S",
+        "sku": "939-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-120-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "939-117-11"
+      },
+      {
+        "size": "M",
+        "sku": "939-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-120-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "939-117-12"
+      },
+      {
+        "size": "L",
+        "sku": "939-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-120-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "939-117-13"
+      },
+      {
+        "size": "XL",
+        "sku": "939-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-120-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "939-117-14"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-2-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-4-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-5-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-27-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-1-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-3-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-120-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-7-15"
+      },
+      {
+        "size": "XXL",
+        "sku": "939-117-15"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-4-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-5-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-27-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-1-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-3-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-120-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-7-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "939-117-178"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-2-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-4-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-5-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-27-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-1-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-3-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-120-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-7-42"
+      },
+      {
+        "size": "XXXL",
+        "sku": "939-117-42"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/1/6/d/e/16deec6a799659a276104241dbee604f73277841_Uneek_Long_Sleeve_Pique_Polo_Black_776_161/Uneek_Long_Sleeve_Pique_Polo_Black_776_161.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/d/0/a/2/d0a2b26d97b026714907a596eac7c6ac1e95e27c_Uneek_Long_Sleeve_Pique_Polo_Royal_776_262/Uneek_Long_Sleeve_Pique_Polo_Royal_776_262.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/9/f/2/39f2e7620c4df835b045dc1d6e45b2ed8b3777a5_Uneek_Long_Sleeve_Pique_Polo_Navy_776_317/Uneek_Long_Sleeve_Pique_Polo_Navy_776_317.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/5/d/a/25da44680face0665b8db2a758965dc68af0a3dc_Uneek_Long_Sleeve_Pique_Polo_Bottle_Green_776_313/Uneek_Long_Sleeve_Pique_Polo_Bottle_Green_776_313.jpg"
+      },
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/9/4/7/5947da776084f019112991ac8eb0e316b73e28a3_Uneek_Long_Sleeve_Pique_Polo_White_776_110/Uneek_Long_Sleeve_Pique_Polo_White_776_110.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/4/4/7/b447e232760cc29c6f0b96abc8a5d47e8590ee4b_uc113_20red_776_271/uc113_20red_776_271.jpg"
+      },
+      {
+        "name": "Maroon",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/5/4/a/c54a9be412fbdf0a5d741631172258df8d105df7_uc113_mr_h_776_131/uc113_mr_h_776_131.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/3/d/6/b3d6f68a4878707e8a9ffae607a5a5cece013816_uc113_hg_h_776_124/uc113_hg_h_776_124.jpg"
+      },
+      {
+        "name": "Charcoal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/1/8/f/0/18f0eb76ffd455950f0c73dfd775b1a9c954715f_uc113_ch_h_776_338/uc113_ch_h_776_338.jpg"
+      }
+    ]
+  },
+  "pro-rtx-polo-shirt": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL",
+      "7XL",
+      "8XL"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "4094-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-6-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-117-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-7-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-5-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-48-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-64-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-3-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-4-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-1346-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-275-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-1159-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-1-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-150-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-152-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-59-10"
+      },
+      {
+        "size": "XS",
+        "sku": "4094-34-10"
+      },
+      {
+        "size": "S",
+        "sku": "4094-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-6-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-117-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-48-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-64-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-4-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-1346-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-275-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-1159-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-1-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-150-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-152-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-59-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-34-11"
+      },
+      {
+        "size": "S",
+        "sku": "4094-154-11"
+      },
+      {
+        "size": "M",
+        "sku": "4094-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-6-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-117-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-48-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-64-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-4-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-1346-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-275-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-1159-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-1-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-150-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-152-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-59-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-34-12"
+      },
+      {
+        "size": "M",
+        "sku": "4094-154-12"
+      },
+      {
+        "size": "L",
+        "sku": "4094-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-6-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-117-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-48-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-64-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-4-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-1346-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-275-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-1159-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-1-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-150-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-152-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-59-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-34-13"
+      },
+      {
+        "size": "L",
+        "sku": "4094-154-13"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-6-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-117-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-48-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-64-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-4-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-1346-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-275-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-1159-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-1-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-150-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-152-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-59-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-34-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4094-154-14"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-2-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-27-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-6-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-117-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-7-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-5-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-48-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-64-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-3-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-4-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-1346-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-275-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-1159-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-1-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-150-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-152-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-59-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-34-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4094-154-787"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-2-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-27-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-6-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-117-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-7-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-5-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-48-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-64-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-3-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-4-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-1346-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-275-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-1159-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-1-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-150-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-152-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-59-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-34-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4094-154-320"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-2-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-27-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-6-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-117-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-7-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-5-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-48-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-64-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-3-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-4-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-1346-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-275-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-1159-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-1-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-150-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-152-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-59-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-34-321"
+      },
+      {
+        "size": "4XL",
+        "sku": "4094-154-321"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-2-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-27-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-6-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-117-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-7-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-5-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-48-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-64-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-3-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-4-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-1346-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-275-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-1159-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-1-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-150-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-152-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-59-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-34-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "4094-154-322"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-2-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-27-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-6-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-117-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-7-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-5-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-48-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-64-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-3-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-4-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-1346-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-275-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-1159-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-1-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "4094-150-456"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-2-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-27-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-6-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-117-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-7-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-5-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-48-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-64-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-3-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-4-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-1346-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-275-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-1159-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-1-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-150-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-152-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-59-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-34-973"
+      },
+      {
+        "size": "7XL",
+        "sku": "4094-154-973"
+      },
+      {
+        "size": "8XL",
+        "sku": "4094-2-974"
+      },
+      {
+        "size": "8XL",
+        "sku": "4094-5-974"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/e/0/a/3e0a9f9c01474e69d0a6d5fb297f47466d68830d_RTX_Pro_Polo_Shirt_Black_2918_878/RTX_Pro_Polo_Shirt_Black_2918_878.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/c/e/1/8ce1a99bcb29afd05e719b8fed2499fba35eb328_RTX_Pro_Polo_Shirt_Bottle_Green_4094_369/RTX_Pro_Polo_Shirt_Bottle_Green_4094_369.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/8/d/f/68df916941ea03064c3df46b6e323320df768cff_RTX_Pro_Polo_Shirt_Burgundy_4094_903/RTX_Pro_Polo_Shirt_Burgundy_4094_903.jpg"
+      },
+      {
+        "name": "Charcoal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/7/a/5/07a5c0ee2fa68ea71830c660600cc8b535e70340_RTX_Pro_Polo_Shirt_Charcoal_4094_380/RTX_Pro_Polo_Shirt_Charcoal_4094_380.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/d/8/a/8d8a32ac0ff319a0d4906bef40abe6963ce6bd91_RTX_Pro_Polo_Shirt_Heather_Grey_4094_916/RTX_Pro_Polo_Shirt_Heather_Grey_4094_916.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/d/9/8/fd9800bb28a8145deacd7cc7f9ec7865efbec252_RTX_Pro_Polo_Shirt_Navy_4094_916/RTX_Pro_Polo_Shirt_Navy_4094_916.jpg"
+      },
+      {
+        "name": "Orange",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/f/8/0/4f8055ad1940951d0707818fdbccfa3d83f928db_RTX_Pro_Polo_Shirt_Orange_4094_593/RTX_Pro_Polo_Shirt_Orange_4094_593.jpg"
+      },
+      {
+        "name": "Purple",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/d/f/6/2df6139ba920faf8de5cbd11d06885a6dcb59e10_RTX_Pro_Polo_Shirt_Purple_4094_632/RTX_Pro_Polo_Shirt_Purple_4094_632.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/0/e/2/50e2e8d8970e736a94f7c324d916dfafd00c48ea_RTX_Pro_Polo_Shirt_Red_4094_959/RTX_Pro_Polo_Shirt_Red_4094_959.jpg"
+      },
+      {
+        "name": "Royal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/a/6/8/b/a68b666d75060ca6b2a4b90c292f3e2f0f3f2eb1_rx101_royal_ft_2918_632/rx101_royal_ft_2918_632.jpg"
+      },
+      {
+        "name": "Sapphire Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/b/2/6/9b26d81e157d1f7a304effec05456b7f6b0eebf6_RTX_Pro_Polo_Shirt_Sapphire_Blue_4094_310/RTX_Pro_Polo_Shirt_Sapphire_Blue_4094_310.jpg"
+      },
+      {
+        "name": "Sky Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/5/f/b/b/5fbba9ddca515b4dcbff72022f9b7574f0befd11_RTX_Pro_Polo_Shirt_Sky_Blue_4094_577/RTX_Pro_Polo_Shirt_Sky_Blue_4094_577.jpg"
+      },
+      {
+        "name": "Solid Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/3/a/1/2/3a12582d36d89d1dffd4721a1169962b595fee48_RTX_Pro_Polo_Shirt_Solid_Grey_4094_761/RTX_Pro_Polo_Shirt_Solid_Grey_4094_761.jpg"
+      },
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/a/1/8/ea18358cc15da80164d0b6c5dd38adee7290ae50_RTX_Pro_Polo_Shirt_White_4094_294/RTX_Pro_Polo_Shirt_White_4094_294.jpg"
+      },
+      {
+        "name": "Yellow",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/b/e/7/9be7ae7f7d2fdc22813cc973219bb611ef88b1d6_RTX_Pro_Polo_Shirt_Yellow_4094_583/RTX_Pro_Polo_Shirt_Yellow_4094_583.jpg"
+      },
+      {
+        "name": "Fuchsia",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/b/6/9/eb69557e93b5a7cba909dc2ee7ddf7272b25b85a_rx101_fuchsia_ft_2918_707/rx101_fuchsia_ft_2918_707.jpg"
+      },
+      {
+        "name": "Kelly Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/a/5/1/ba51c31de934d763c262c069c8600541f7c1a94d_rx101_kellygreen_ft_2918_675/rx101_kellygreen_ft_2918_675.jpg"
+      },
+      {
+        "name": "Khaki",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/5/4/6/7546c44cad29240fcbc20d6c0e1b23b52d7d3d50_rx101_khaki_ft_2918_938/rx101_khaki_ft_2918_938.jpg"
+      },
+      {
+        "name": "Turquoise",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/b/a/0/d/ba0d0fb418feed52ad14ee1b65af1e2f7479d9ba_rx101_turquoise_ft_2918_635/rx101_turquoise_ft_2918_635.jpg"
+      }
+    ]
+  },
+  "pro-rtx-long-sleeve-polo": {
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "sku": "4831-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "4831-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "4831-1159-11"
+      },
+      {
+        "size": "S",
+        "sku": "4831-117-11"
+      },
+      {
+        "size": "S",
+        "sku": "4831-440-11"
+      },
+      {
+        "size": "S",
+        "sku": "4831-1-11"
+      },
+      {
+        "size": "M",
+        "sku": "4831-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "4831-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "4831-1159-12"
+      },
+      {
+        "size": "M",
+        "sku": "4831-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "4831-117-12"
+      },
+      {
+        "size": "M",
+        "sku": "4831-440-12"
+      },
+      {
+        "size": "M",
+        "sku": "4831-1-12"
+      },
+      {
+        "size": "L",
+        "sku": "4831-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "4831-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "4831-1159-13"
+      },
+      {
+        "size": "L",
+        "sku": "4831-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "4831-117-13"
+      },
+      {
+        "size": "L",
+        "sku": "4831-440-13"
+      },
+      {
+        "size": "L",
+        "sku": "4831-1-13"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-1159-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-117-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-440-14"
+      },
+      {
+        "size": "XL",
+        "sku": "4831-1-14"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-2-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-5-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-1159-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-27-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-117-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-440-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "4831-1-787"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-2-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-5-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-1159-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-27-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-117-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-440-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "4831-1-320"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-5-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-1159-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-27-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-117-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-440-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "4831-1-178"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/f/9/d/cf9dad54295fdae3d0c0038bc836bb69147519ea_rx102_black_ft_1200c1200_3708_201/rx102_black_ft_1200c1200_3708_201.jpg"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/c/c/b/6/ccb6e16a5d003b92d340dff361728d807a45f32b_rx102_navy_ft_480x408_3708_333/rx102_navy_ft_480x408_3708_333.jpg"
+      },
+      {
+        "name": "Solid Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/5/7/b/757b7b5d51e547692e7a1000193b4ba989e3f666_rx102_solidgrey_ft_480x480_3708_750/rx102_solidgrey_ft_480x480_3708_750.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/a/3/b/d/a3bd4545bc80675136bdc7698abce9f606bb358e_rx102_bottlegreen_ft_3708_119/rx102_bottlegreen_ft_3708_119.jpg"
+      },
+      {
+        "name": "Charcoal",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/8/e/c/8/8ec886a61160de68e3af91148157bb06a403e9fd_rx102_charcoal_ft_3708_130/rx102_charcoal_ft_3708_130.jpg"
+      },
+      {
+        "name": "Royal Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/6/e/d/c/6edc1d5a5ff1614f5b161d74dbe4fd0b88e18455_rx102_royalblue_ft_3708_660/rx102_royalblue_ft_3708_660.jpg"
+      },
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/f/3/6/8/f368515a4db4446c563564b5c464ba408afcdfa4_rx102_white_ft_3708_435/rx102_white_ft_3708_435.jpg"
+      }
+    ]
+  },
+  "regatta-mens-pro-50-50-pique-polo-shirt": {
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL",
+      "2XS"
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "sku": "7936-2-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-27-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-6-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-7-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-5-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-3-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-440-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-1159-10"
+      },
+      {
+        "size": "XS",
+        "sku": "7936-1-10"
+      },
+      {
+        "size": "S",
+        "sku": "7936-2-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-27-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-6-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-7-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-5-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-3-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-440-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-1159-11"
+      },
+      {
+        "size": "S",
+        "sku": "7936-1-11"
+      },
+      {
+        "size": "M",
+        "sku": "7936-2-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-27-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-6-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-7-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-5-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-3-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-440-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-1159-12"
+      },
+      {
+        "size": "M",
+        "sku": "7936-1-12"
+      },
+      {
+        "size": "L",
+        "sku": "7936-2-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-27-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-6-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-7-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-5-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-3-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-440-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-1159-13"
+      },
+      {
+        "size": "L",
+        "sku": "7936-1-13"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-2-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-27-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-6-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-7-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-5-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-3-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-440-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-1159-14"
+      },
+      {
+        "size": "XL",
+        "sku": "7936-1-14"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-2-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-27-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-6-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-7-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-5-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-3-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-440-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-1159-787"
+      },
+      {
+        "size": "2XL",
+        "sku": "7936-1-787"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-2-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-27-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-6-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-7-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-5-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-3-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-440-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-1159-320"
+      },
+      {
+        "size": "3XL",
+        "sku": "7936-1-320"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-2-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-27-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-6-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-7-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-5-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-3-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-440-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-1159-178"
+      },
+      {
+        "size": "4XL",
+        "sku": "7936-1-178"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-2-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-27-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-6-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-7-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-5-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-3-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-440-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-1159-322"
+      },
+      {
+        "size": "5XL",
+        "sku": "7936-1-322"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-2-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-27-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-6-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-7-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-5-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-3-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-440-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-1159-456"
+      },
+      {
+        "size": "6XL",
+        "sku": "7936-1-456"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-2-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-27-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-6-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-7-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-5-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-3-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-440-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-1159-458"
+      },
+      {
+        "size": "2XS",
+        "sku": "7936-1-458"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/7/9/c/079c02bff56d568ee3ab06fd95b19115c329ed83_trs101_800_p_1_6850_842/trs101_800_p_1_6850_842.jpg"
+      },
+      {
+        "name": "Bottle Green",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/d/a/6/7da6b16a055b5189a801fc60f3e3835c4a64c907_trs101_24x_p_1_6850_689/trs101_24x_p_1_6850_689.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/9/9/1/e/991ecc4255787cbed15675020a523e4353284636_trs101_173_p_1_1_6850_976/trs101_173_p_1_1_6850_976.jpg"
+      },
+      {
+        "name": "Heather Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/a/1/f/a/a1fa68165f26e99a958480f395e4ef641c9278e6_TRS101P_2EC_P_3/TRS101P_2EC_P_3.png"
+      },
+      {
+        "name": "Navy",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/e/d/b/7/edb77b118cfb8f7d8454ae456f2b510d53d326eb_trs101_540_p_1_6850_499/trs101_540_p_1_6850_499.jpg"
+      },
+      {
+        "name": "Red",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/7/c/4/0/7c40fa888443113148eb52b424486d57331c6b17_trs101_100_p_1_6850_276/trs101_100_p_1_6850_276.jpg"
+      },
+      {
+        "name": "Royal Blue",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/0/8/f/0/08f038a0f500a8b04e8f7fc06fcec5fd2b83bc82_trs101_76m_p_1_6850_611/trs101_76m_p_1_6850_611.jpg"
+      },
+      {
+        "name": "Solid Grey",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/4/8/7/6/48761eac42e29406bc5b9dcd5474ee2d94beb0bf_trs101_1ds_p_1_6850_714/trs101_1ds_p_1_6850_714.jpg"
+      },
+      {
+        "name": "White",
+        "image_url": "https://ik.imagekit.io/c2o/prd/ik-seo/tr:n-original/2/b/f/5/2bf5be27a5824e7210d515893362b33ca083a82f_trs101_900_p_1_6850_235/trs101_900_p_1_6850_235.jpg"
+      }
+    ]
+  }
+}
