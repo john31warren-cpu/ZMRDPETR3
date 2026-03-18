@@ -17,7 +17,7 @@ const emptyAddress: CheckoutAddress = {
   line2: "",
   city: "",
   postcode: "",
-  country: "England",
+  country: "United Kingdom",
 };
 
 export function AddressForm({
@@ -28,7 +28,7 @@ export function AddressForm({
 }: AddressFormProps) {
   const [form, setForm] = useState<CheckoutAddress>(() => {
     const base = initialAddress ?? emptyAddress;
-    return { ...base, country: "England" };
+    return { ...base, country: "United Kingdom" };
   });
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -36,7 +36,7 @@ export function AddressForm({
     if (!form.firstName.trim() || !form.lastName.trim() || !form.line1.trim() || !form.city.trim() || !form.postcode.trim()) {
       return;
     }
-    onSave({ ...form, country: "England" });
+    onSave({ ...form, country: "United Kingdom" });
   };
 
   return (
@@ -152,7 +152,7 @@ export function AddressForm({
         </label>
         <input
           type="text"
-          value="England"
+          value="United Kingdom"
           readOnly
           className="w-full rounded border border-neutral-300 bg-neutral-50 px-3 py-2 text-sm text-neutral-600"
         />

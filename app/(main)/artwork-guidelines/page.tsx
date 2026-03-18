@@ -108,7 +108,7 @@ export default function ArtworkGuidelinesPage() {
                 </p>
                 <p className="text-neutral-600">
                   We accept: jpg, jpeg, gif, bmp, ai, eps, ps, pdf, png, psd, svg,
-                  tiff, tif. Maximum file size for upload is <strong>50mb</strong>.
+                  tiff, tif. Maximum file size for upload is <strong>200 MB</strong>.
                 </p>
               </div>
               <div className="rounded-xl border border-neutral-200 bg-white p-6">

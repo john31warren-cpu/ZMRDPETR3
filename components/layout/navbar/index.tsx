@@ -15,7 +15,7 @@ const { SITE_NAME } = process.env;
 
 const UTILITY_LINKS: UtilityLink[] = [
   { label: "Bulk / 100+ wearers?", path: "/bulk" },
-  { label: "Track order", path: "/track" },
+  { label: "Track order", path: "/profile" },
   { label: "Editor", path: "/editor/start" },
 ];
 

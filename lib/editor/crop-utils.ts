@@ -1,5 +1,15 @@
 import type { Crop } from "react-image-crop";
 
+/** Convert data URL to Blob (avoids JSON.stringify of huge base64). */
+export function dataUrlToBlob(dataUrl: string): Blob {
+  const [header, base64] = dataUrl.split(",");
+  const mime = header?.match(/data:([^;]+)/)?.[1] ?? "image/png";
+  const binary = atob(base64 ?? "");
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+  return new Blob([bytes], { type: mime });
+}
+
 /** Fetch image URL and convert to data URL. */
 export function urlToDataUrl(url: string): Promise<string> {
   return fetch(url)
@@ -63,6 +73,62 @@ function getPixelCrop(
   const width = Math.max(1, (num(crop.width) / 100) * imgWidth);
   const height = Math.max(1, (num(crop.height) / 100) * imgHeight);
   return { x, y, width, height };
+}
+
+/**
+ * Resize a data URL to fit under maxBytes. Keeps payload small to avoid
+ * JSON.stringify "Invalid string length" and Supabase Storage limits.
+ */
+export function resizeDataUrlToFitMaxBytes(
+  dataUrl: string,
+  maxBytes: number = 40 * 1024 * 1024
+): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      let w = img.naturalWidth;
+      let h = img.naturalHeight;
+      const minDim = 600;
+
+      const tryExport = (width: number, height: number): string => {
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.max(1, width);
+        canvas.height = Math.max(1, height);
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return "";
+        ctx.drawImage(img, 0, 0, width, height);
+        return canvas.toDataURL("image/png");
+      };
+
+      const getSize = (url: string): number => {
+        const b64 = url.includes(",") ? url.split(",")[1] ?? "" : url;
+        return (b64.length * 3) / 4;
+      };
+
+      let result = tryExport(w, h);
+      let size = getSize(result);
+
+      if (size <= maxBytes) {
+        resolve(result);
+        return;
+      }
+
+      // Scale down until it fits (PNG stays compatible with C2O)
+      let scale = Math.sqrt(maxBytes / size) * 0.85;
+      for (let i = 0; i < 10; i++) {
+        w = Math.max(minDim, Math.round(w * scale));
+        h = Math.max(minDim, Math.round(h * scale));
+        result = tryExport(w, h);
+        size = getSize(result);
+        if (size <= maxBytes) break;
+        scale *= 0.7;
+      }
+
+      resolve(result);
+    };
+    img.onerror = () => reject(new Error("Failed to load image"));
+    img.src = dataUrl;
+  });
 }
 
 /** Crop image and return as data URL. Uses loaded image's natural dimensions. */

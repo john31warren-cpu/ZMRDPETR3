@@ -155,7 +155,7 @@ export default function CartModal({
                                 <Link
                                   href={editorHref}
                                   onClick={closeCart}
-                                  className="mt-2 inline-block w-fit rounded bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white hover:bg-neutral-800"
+                                  className="mt-2 inline-block w-fit rounded bg-green-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-green-700"
                                 >
                                   Edit design
                                 </Link>

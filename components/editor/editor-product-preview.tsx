@@ -287,7 +287,7 @@ export function EditorProductPreview({
 
       <div
         ref={containerRef}
-        className="relative flex min-h-[420px] items-center justify-center overflow-hidden rounded-lg border border-neutral-200 bg-neutral-50"
+        className="relative flex min-h-[600px] items-center justify-center overflow-hidden rounded-lg border border-neutral-200 bg-neutral-50"
         onMouseDown={handleMouseDown}
         style={{
           cursor: isDragging ? "grabbing" : "grab",
@@ -301,7 +301,7 @@ export function EditorProductPreview({
             transformOrigin: "center center",
           }}
         >
-          <div className="relative aspect-square max-h-[520px] w-full max-w-[520px] shrink-0">
+          <div className="relative aspect-square max-h-[900px] w-full max-w-[900px] shrink-0">
             {!mockupError ? (
               <img
                 src={getMockupImagePath(slug, effectiveColorSlug, view)}

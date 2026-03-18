@@ -19,6 +19,7 @@ import {
   getMockupImagePath,
   toColorSlug,
 } from "lib/editor/mockups";
+import { sortSizesForFilter } from "lib/size-sort";
 
 type StockBySku = Record<string, { inStock: boolean; stockLevel: number }>;
 
@@ -312,7 +313,7 @@ export default function BasketPage() {
                     )}
                   </td>
                   <td className="p-3 align-top">
-                    <div className="min-w-[180px]">
+                    <div className="min-w-[220px]">
                       <div className="flex flex-col gap-y-1">
                         {(() => {
                           const product = getProductBySlug(line.productSlug);
@@ -321,12 +322,12 @@ export default function BasketPage() {
                             opts?.availableSizesByColor[
                               String(line.colorIndex)
                             ] ?? product?.sizes ?? [];
-                          const sizes = [
+                          const sizes = sortSizesForFilter([
                             ...new Set([
                               ...availableForColor,
                               ...Object.keys(breakdown),
                             ]),
-                          ].sort();
+                          ]);
                           return sizes.map((size) => {
                             const sizeQty = breakdown[size] ?? 0;
                             const stock = getStockForLineSize(line, size);
@@ -350,117 +351,120 @@ export default function BasketPage() {
                             return (
                               <div
                                 key={size}
-                                className="flex flex-wrap items-center gap-x-2 gap-y-0.5"
+                                className="flex flex-nowrap items-center gap-x-2 gap-y-0.5"
                               >
                                 <span className="w-8 shrink-0 text-xs font-medium text-neutral-600">
                                   {size}
                                 </span>
                                 {stockLabel ? (
                                   <span
-                                    className={`shrink-0 text-[10px] ${
+                                    className={`min-w-0 shrink text-[10px] ${
                                       !stock.inStock
                                         ? "text-red-600"
                                         : stock.stockLevel < 10
                                           ? "text-amber-600"
                                           : "text-neutral-500"
                                     }`}
+                                    title={stockLabel}
                                   >
                                     {stockLabel}
                                   </span>
                                 ) : null}
-                                <button
-                                  type="button"
-                                  aria-label={`Decrease ${size}`}
-                                  onClick={() => {
-                                    const current = breakdown[size] ?? 0;
-                                    const next = { ...breakdown };
-                                    if (current <= 1) {
-                                      delete next[size];
-                                    } else {
-                                      next[size] = current - 1;
-                                    }
-                                    updateLine(line.id, {
-                                      sizeBreakdown: next,
-                                    });
-                                    setLocalBreakdowns((prev) => {
-                                      const p = { ...prev };
-                                      delete p[line.id];
-                                      return p;
-                                    });
-                                  }}
-                                  disabled={sizeQty <= 0}
-                                  className="flex h-7 w-6 shrink-0 items-center justify-center rounded border border-neutral-300 text-neutral-600 hover:bg-neutral-100 disabled:opacity-50"
-                                >
-                                  <MinusIcon className="h-3 w-3" />
-                                </button>
-                                <input
-                                  type="number"
-                                  min={0}
-                                  max={maxQty}
-                                  value={sizeQty}
-                                  onChange={(e) => {
-                                    const v = e.target.value;
-                                    const num =
-                                      v === ""
-                                        ? 0
-                                        : Math.max(
-                                            0,
-                                            Math.floor(
-                                              Number.parseFloat(v)
-                                            )
-                                          );
-                                    setBreakdownQty(line.id, size, num);
-                                  }}
-                                  onFocus={(e) => e.target.select()}
-                                  onBlur={() => applyLineUpdate(line.id)}
-                                  onKeyDown={(e) => {
-                                    if (e.key === "Enter") {
-                                      e.currentTarget.blur();
-                                    }
-                                  }}
-                                  readOnly={hasStockData && !stock.inStock}
-                                  disabled={hasStockData && !stock.inStock}
-                                  className="h-7 w-12 shrink-0 rounded border border-neutral-300 px-1 text-center text-sm disabled:cursor-not-allowed disabled:bg-neutral-100 [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
-                                />
-                                <button
-                                  type="button"
-                                  aria-label={`Increase ${size}`}
-                                  onClick={() => {
-                                    const current = breakdown[size] ?? 0;
-                                    const stock = getStockForLineSize(
-                                      line,
-                                      size
-                                    );
-                                    const hasData =
-                                      Object.keys(stockBySku).length > 0;
-                                    const max =
-                                      hasData && stock.inStock
-                                        ? (stock.stockLevel > 0
-                                            ? stock.stockLevel
-                                            : FALLBACK_MAX_STOCK)
-                                        : 0;
-                                    const newQty = hasData
-                                      ? Math.min(current + 1, max)
-                                      : current + 1;
-                                    if (newQty === current) return;
-                                    const next = {
-                                      ...breakdown,
-                                      [size]: newQty,
-                                    };
-                                    updateLine(line.id, {
-                                      sizeBreakdown: next,
-                                    });
-                                    setLocalBreakdowns((prev) => {
-                                      const p = { ...prev };
-                                      delete p[line.id];
-                                      return p;
-                                    });
-                                  }}
-                                  disabled={!canIncrease}
-                                  className="flex h-7 w-6 shrink-0 items-center justify-center rounded border border-neutral-300 text-neutral-600 hover:bg-neutral-100 disabled:opacity-50 disabled:cursor-not-allowed"
-                                >
-                                  <PlusIcon className="h-3 w-3" />
-                                </button>
+                                <div className="ml-auto flex shrink-0 items-center gap-0 rounded border border-neutral-300">
+                                  <button
+                                    type="button"
+                                    aria-label={`Decrease ${size}`}
+                                    onClick={() => {
+                                      const current = breakdown[size] ?? 0;
+                                      const next = { ...breakdown };
+                                      if (current <= 1) {
+                                        delete next[size];
+                                      } else {
+                                        next[size] = current - 1;
+                                      }
+                                      updateLine(line.id, {
+                                        sizeBreakdown: next,
+                                      });
+                                      setLocalBreakdowns((prev) => {
+                                        const p = { ...prev };
+                                        delete p[line.id];
+                                        return p;
+                                      });
+                                    }}
+                                    disabled={sizeQty <= 0}
+                                    className="flex h-7 w-7 shrink-0 items-center justify-center text-neutral-600 hover:bg-neutral-100 disabled:opacity-50"
+                                  >
+                                    <MinusIcon className="h-3 w-3" />
+                                  </button>
+                                  <input
+                                    type="number"
+                                    min={0}
+                                    max={maxQty}
+                                    value={sizeQty}
+                                    onChange={(e) => {
+                                      const v = e.target.value;
+                                      const num =
+                                        v === ""
+                                          ? 0
+                                          : Math.max(
+                                              0,
+                                              Math.floor(
+                                                Number.parseFloat(v)
+                                              )
+                                            );
+                                      setBreakdownQty(line.id, size, num);
+                                    }}
+                                    onFocus={(e) => e.target.select()}
+                                    onBlur={() => applyLineUpdate(line.id)}
+                                    onKeyDown={(e) => {
+                                      if (e.key === "Enter") {
+                                        e.currentTarget.blur();
+                                      }
+                                    }}
+                                    readOnly={hasStockData && !stock.inStock}
+                                    disabled={hasStockData && !stock.inStock}
+                                    className="h-7 w-10 shrink-0 border-0 border-l border-r border-neutral-300 bg-transparent px-1 text-center text-sm disabled:cursor-not-allowed disabled:bg-neutral-100 [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+                                  />
+                                  <button
+                                    type="button"
+                                    aria-label={`Increase ${size}`}
+                                    onClick={() => {
+                                      const current = breakdown[size] ?? 0;
+                                      const stock = getStockForLineSize(
+                                        line,
+                                        size
+                                      );
+                                      const hasData =
+                                        Object.keys(stockBySku).length > 0;
+                                      const max =
+                                        hasData && stock.inStock
+                                          ? (stock.stockLevel > 0
+                                              ? stock.stockLevel
+                                              : FALLBACK_MAX_STOCK)
+                                          : 0;
+                                      const newQty = hasData
+                                        ? Math.min(current + 1, max)
+                                        : current + 1;
+                                      if (newQty === current) return;
+                                      const next = {
+                                        ...breakdown,
+                                        [size]: newQty,
+                                      };
+                                      updateLine(line.id, {
+                                        sizeBreakdown: next,
+                                      });
+                                      setLocalBreakdowns((prev) => {
+                                        const p = { ...prev };
+                                        delete p[line.id];
+                                        return p;
+                                      });
+                                    }}
+                                    disabled={!canIncrease}
+                                    className="flex h-7 w-7 shrink-0 items-center justify-center text-neutral-600 hover:bg-neutral-100 disabled:opacity-50 disabled:cursor-not-allowed"
+                                  >
+                                    <PlusIcon className="h-3 w-3" />
+                                  </button>
+                                </div>
                               </div>
                             );
                           });

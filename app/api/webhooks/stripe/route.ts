@@ -83,11 +83,18 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       session.customer_email ??
       null;
 
+    const orderNumberRaw = metadata.orderNumber;
+    const orderNumber =
+      typeof orderNumberRaw === "string" && /^\d+$/.test(orderNumberRaw)
+        ? parseInt(orderNumberRaw, 10)
+        : null;
+
     const supabase = getServerSupabase();
     const userId = (metadata.userId as string)?.trim() || null;
     const { error: insertError } = await supabase.from("stripe_orders").insert({
       stripe_session_id: session.id,
       stripe_payment_intent_id: stripePaymentIntentId,
+      order_number: orderNumber,
       line_items: lineItems,
       shipping_address: shippingAddress,
       customer_email: customerEmail,
@@ -142,9 +149,10 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
 
     if (customerEmail) {
       const trackUrl = `${baseUrl}/track?orderId=${encodeURIComponent(session.id)}&email=${encodeURIComponent(customerEmail)}`;
+      const displayOrderNumber = orderNumber != null ? `#${orderNumber}` : session.id;
       const emailResult = await sendOrderConfirmation({
         to: customerEmail,
-        orderNumber: session.id,
+        orderNumber: displayOrderNumber,
         c2oOrderId,
         lineItems,
         shippingAddress,

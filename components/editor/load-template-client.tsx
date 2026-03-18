@@ -105,10 +105,10 @@ export function LoadTemplateClient({
         <p className="text-red-600">{error}</p>
         <button
           type="button"
-          onClick={() => router.push("/profile/designs")}
+          onClick={() => router.push("/profile")}
           className="rounded bg-teal-600 px-4 py-2 text-sm font-medium text-white"
         >
-          Back to My Designs
+          Back to My Account
         </button>
       </div>
     );

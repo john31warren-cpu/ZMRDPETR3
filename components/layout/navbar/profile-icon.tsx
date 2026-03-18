@@ -94,10 +94,10 @@ export default function ProfileIcon({
       >
         <MenuItem>
           <Link
-            href="/profile/designs"
-            className="block px-4 py-2 text-left text-sm text-neutral-700 hover:bg-neutral-50"
+            href="/profile"
+            className="block px-4 py-2 text-left text-sm font-medium text-neutral-900 hover:bg-neutral-50"
           >
-            My designs
+            My Account
           </Link>
         </MenuItem>
         <MenuItem>

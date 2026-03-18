@@ -10,8 +10,14 @@ import { CheckoutOrderSummary } from "components/checkout/checkout-order-summary
 import type { CheckoutAddress } from "components/checkout/checkout-context";
 import { UsageRightsInfo } from "components/checkout/usage-rights-info";
 import { CheckoutStepper } from "components/checkout/checkout-stepper";
+import { CheckoutPaymentErrorBoundary } from "components/checkout/checkout-payment-error-boundary";
 import { useCheckoutAddresses } from "components/checkout/checkout-address-select";
 import { createClient } from "lib/supabase/client";
+import {
+  DELIVERY_DAYS,
+  DELIVERY_DAY_RANGE,
+  formatDeliveryDate,
+} from "lib/checkout/constants";
 
 const stripePromise = loadStripe(
   process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!
@@ -52,7 +58,7 @@ const emptyForm: FormData = {
     line2: "",
     city: "",
     postcode: "",
-    country: "England",
+    country: "United Kingdom",
   },
   deliveryMethod: "standard",
   orderNotes: "",
@@ -134,12 +140,15 @@ export default function CheckoutPage() {
   const [formError, setFormError] = useState<string | null>(null);
   const [checkoutError, setCheckoutError] = useState<string | null>(null);
   const [payLoading, setPayLoading] = useState(false);
+  const [paymentFormReady, setPaymentFormReady] = useState(false);
   const checkoutRef = useRef<StripeCheckout | null>(null);
   const paymentElementRef = useRef<StripePaymentElement | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const addressContainerRef = useRef<HTMLDivElement>(null);
   const sessionIdRef = useRef<string | null>(null);
   const addressElementRef = useRef<import("@stripe/stripe-js").StripeAddressElement | null>(null);
+  const billingAddressContainerRef = useRef<HTMLDivElement>(null);
+  const billingAddressElementRef = useRef<import("@stripe/stripe-js").StripeAddressElement | null>(null);
   const {
     isLoggedIn,
     addresses: savedAddresses,
@@ -151,6 +160,7 @@ export default function CheckoutPage() {
   const [selectedSavedAddressId, setSelectedSavedAddressId] = useState<string | null>(null);
   const [showAddAddressForm, setShowAddAddressForm] = useState(false);
   const [userLoaded, setUserLoaded] = useState(false);
+  const [paymentRetryKey, setPaymentRetryKey] = useState(0);
 
   // Registered: load user profile (name, phone) from metadata
   useEffect(() => {
@@ -208,6 +218,7 @@ export default function CheckoutPage() {
             country: addr.country,
             companyName: addr.companyName,
           },
+          companyName: addr.companyName ?? prev.companyName,
         }));
       }
     }
@@ -215,28 +226,45 @@ export default function CheckoutPage() {
 
   const handleNextStep = useCallback(async () => {
     if (isLoggedIn) {
-      const err = validateDeliveryStep(form, isLoggedIn, savedAddresses, selectedSavedAddressId);
-      if (err) {
-        setFormError(err);
-        return;
-      }
-      if (savedAddresses.length === 0 && form.address.line1?.trim()) {
-        const result = await saveAddress(form.address);
-        if (!result.ok) {
-          setFormError("Failed to save address");
+      if (step === 1) {
+        const err = validateStep1(form);
+        if (err) {
+          setFormError(err);
           return;
         }
-        if (result.id) setSelectedSavedAddressId(result.id);
+        setFormError(null);
+        setStep(2);
+      } else if (step === 2) {
+        const err = validateDeliveryStep(form, isLoggedIn, savedAddresses, selectedSavedAddressId);
+        if (err) {
+          setFormError(err);
+          return;
+        }
+        if (savedAddresses.length === 0 || showAddAddressForm) {
+          const err2 = validateStep2(form);
+          if (err2) {
+            setFormError(err2);
+            return;
+          }
+        }
+        if (savedAddresses.length === 0 && form.address.line1?.trim()) {
+          const result = await saveAddress(form.address);
+          if (!result.ok) {
+            setFormError("Failed to save address");
+            return;
+          }
+          if (result.id) setSelectedSavedAddressId(result.id);
+        }
+        setFormError(null);
+        setDeliveryAddress({
+          ...form.address,
+          firstName: form.firstName,
+          lastName: form.lastName,
+        });
+        setShippingOption(form.deliveryMethod);
+        setCheckoutError(null);
+        setShowPayment(true);
       }
-      setFormError(null);
-      setDeliveryAddress({
-        ...form.address,
-        firstName: form.firstName,
-        lastName: form.lastName,
-      });
-      setShippingOption(form.deliveryMethod);
-      setCheckoutError(null);
-      setShowPayment(true);
     } else {
       if (step === 1) {
         const err = validateStep1(form);
@@ -253,20 +281,17 @@ export default function CheckoutPage() {
         setShowPayment(true);
       }
     }
-  }, [step, form, isLoggedIn, savedAddresses, selectedSavedAddressId, saveAddress, setDeliveryAddress, setShippingOption]);
+  }, [step, form, isLoggedIn, savedAddresses, selectedSavedAddressId, showAddAddressForm, saveAddress, setDeliveryAddress, setShippingOption]);
 
   const handleBackStep = useCallback(() => {
     if (showPayment) {
       setShowPayment(false);
-      if (isLoggedIn) {
-        // stay on step 1 (delivery)
-      } else {
-        setStep(2);
-      }
-    } else if (!isLoggedIn && step === 2) {
+      setPaymentFormReady(false);
+      setStep(2);
+    } else if (step === 2) {
       setStep(1);
     }
-  }, [step, showPayment, isLoggedIn]);
+  }, [step, showPayment]);
 
   useEffect(() => {
     if (!showPayment || !containerRef.current || lines.length === 0) return;
@@ -358,16 +383,36 @@ export default function CheckoutPage() {
         const checkout = stripe.initCheckout({
           clientSecret,
           defaultValues,
+          elementsOptions: {
+            syncAddressCheckbox: "shipping",
+          },
         });
 
         if (!mounted || !containerRef.current) return;
 
         checkoutRef.current = checkout;
 
+        let elementsReady = 0;
+        const totalElements = 3;
+        const maybeSetReady = () => {
+          elementsReady += 1;
+          if (mounted && elementsReady >= totalElements) {
+            setPaymentFormReady(true);
+          }
+        };
+
         if (addressContainerRef.current) {
           const addressElement = checkout.createShippingAddressElement();
           addressElementRef.current = addressElement;
+          addressElement.on("ready", maybeSetReady);
           addressElement.mount(addressContainerRef.current);
+        }
+
+        if (billingAddressContainerRef.current) {
+          const billingElement = checkout.createBillingAddressElement();
+          billingAddressElementRef.current = billingElement;
+          billingElement.on("ready", maybeSetReady);
+          billingElement.mount(billingAddressContainerRef.current);
         }
 
         const paymentElement = checkout.createPaymentElement({
@@ -377,6 +422,11 @@ export default function CheckoutPage() {
             radios: "never",
           },
           paymentMethodOrder: ["card"],
+          fields: {
+            billingDetails: {
+              address: "never",
+            },
+          },
         });
         paymentElement.on("loaderror", (event: { error?: { message?: string } }) => {
           if (mounted) {
@@ -384,6 +434,7 @@ export default function CheckoutPage() {
             setCheckoutError(msg);
           }
         });
+        paymentElement.on("ready", maybeSetReady);
         paymentElementRef.current = paymentElement;
         paymentElement.mount(containerRef.current);
       } catch (err) {
@@ -402,6 +453,7 @@ export default function CheckoutPage() {
       const sessionId = sessionIdRef.current;
       const paymentElement = paymentElementRef.current;
       const addressEl = addressElementRef.current;
+      const billingEl = billingAddressElementRef.current;
       const checkout = checkoutRef.current;
       if (addressEl) {
         try {
@@ -410,6 +462,14 @@ export default function CheckoutPage() {
           // ignore
         }
         addressElementRef.current = null;
+      }
+      if (billingEl) {
+        try {
+          billingEl.destroy();
+        } catch {
+          // ignore
+        }
+        billingAddressElementRef.current = null;
       }
       if (paymentElement) {
         try {
@@ -426,7 +486,7 @@ export default function CheckoutPage() {
         sessionIdRef.current = null;
       }
     };
-  }, [showPayment, lines, isLoggedIn, form.firstName, form.lastName, form.email, form.phone, form.taxId, form.address, form.deliveryMethod, form.orderNotes, form.companyName, form.customerType, form.usageRightsConfirmed]);
+  }, [showPayment, paymentRetryKey, lines, isLoggedIn, form.firstName, form.lastName, form.email, form.phone, form.taxId, form.address, form.deliveryMethod, form.orderNotes, form.companyName, form.customerType, form.usageRightsConfirmed]);
 
   useEffect(() => {
     if (!showPayment || !sessionIdRef.current) return;
@@ -498,8 +558,23 @@ export default function CheckoutPage() {
   const handleGoBack = useCallback(() => {
     setCheckoutError(null);
     setShowPayment(false);
+    setPaymentFormReady(false);
     if (!isLoggedIn) setStep(2);
   }, [isLoggedIn]);
+
+  const handleStepClick = useCallback(
+    (stepId: number) => {
+      if (showPayment) {
+        setCheckoutError(null);
+        setShowPayment(false);
+        setPaymentFormReady(false);
+        setStep(stepId);
+      } else if (step === 2 && stepId === 1) {
+        setStep(1);
+      }
+    },
+    [showPayment, step]
+  );
 
   if (!hydrated) {
     return (
@@ -526,11 +601,6 @@ export default function CheckoutPage() {
     );
   }
 
-  const REGISTERED_STEPS = [
-    { id: 1, label: "Delivery" },
-    { id: 2, label: "Payment" },
-  ] as const;
-
   if (showPayment) {
     return (
       <div className="mx-auto max-w-6xl px-4 py-8">
@@ -538,8 +608,8 @@ export default function CheckoutPage() {
           Checkout
         </h1>
         <CheckoutStepper
-          currentStep={isLoggedIn ? 2 : 3}
-          steps={isLoggedIn ? REGISTERED_STEPS : undefined}
+          currentStep={3}
+          onStepClick={handleStepClick}
         />
         {checkoutError && (
           <div className="mb-6 rounded-lg border border-red-200 bg-red-50 p-4">
@@ -554,7 +624,21 @@ export default function CheckoutPage() {
           </div>
         )}
         <div className="grid gap-8 lg:grid-cols-[1fr_auto]">
-          <div className="space-y-6">
+          <CheckoutPaymentErrorBoundary
+            onRetry={() => setPaymentRetryKey((k) => k + 1)}
+            onGoBack={handleGoBack}
+          >
+            <div className="relative space-y-6">
+              {!paymentFormReady && !checkoutError && (
+              <div className="absolute inset-0 z-[100] flex min-h-[480px] items-center justify-center rounded-lg bg-white">
+                <div className="flex flex-col items-center gap-3">
+                  <div className="h-8 w-8 animate-spin rounded-full border-2 border-neutral-300 border-t-green-600" />
+                  <p className="text-sm font-medium text-neutral-600">
+                    Preparing payment form…
+                  </p>
+                </div>
+              </div>
+            )}
             <div className="rounded-lg border border-neutral-200 bg-white p-6">
               <h2 className="mb-4 text-lg font-semibold text-neutral-900">
                 Delivery address
@@ -570,6 +654,15 @@ export default function CheckoutPage() {
               >
                 Edit details
               </button>
+            </div>
+            <div className="rounded-lg border border-neutral-200 bg-white p-6">
+              <h2 className="mb-4 text-lg font-semibold text-neutral-900">
+                Billing address
+              </h2>
+              <div
+                ref={billingAddressContainerRef}
+                className="min-h-[120px] rounded border border-neutral-200 bg-neutral-50/50 p-4"
+              />
             </div>
             <div className="rounded-lg border border-neutral-200 bg-white p-6">
               <h2 className="mb-4 text-lg font-semibold text-neutral-900">
@@ -598,6 +691,7 @@ export default function CheckoutPage() {
               </div>
             </div>
           </div>
+          </CheckoutPaymentErrorBoundary>
           <div className="lg:w-80">
             <div className="sticky top-8 rounded-lg border border-neutral-200 bg-neutral-50 p-6">
               <CheckoutOrderSummary />
@@ -627,8 +721,8 @@ export default function CheckoutPage() {
         Checkout
       </h1>
       <CheckoutStepper
-        currentStep={isLoggedIn ? 1 : step}
-        steps={isLoggedIn ? REGISTERED_STEPS : undefined}
+        currentStep={step}
+        onStepClick={handleStepClick}
       />
 
       <div className="grid gap-8 lg:grid-cols-[1fr_auto]">
@@ -641,7 +735,7 @@ export default function CheckoutPage() {
               }}
               className="space-y-4"
             >
-              {!isLoggedIn && step === 1 && (
+              {step === 1 && (
                 <>
                   <h2 className="mb-4 text-lg font-semibold text-neutral-900">
                     1. Customer info
@@ -803,10 +897,10 @@ export default function CheckoutPage() {
               </div>
                 </>
               )}
-              {((!isLoggedIn && step === 2) || isLoggedIn) && (
+              {step === 2 && (
                 <>
                   <h2 className="mb-4 text-lg font-semibold text-neutral-900">
-                    {isLoggedIn ? "1" : "2"}. Delivery address & delivery option
+                    2. Delivery address & delivery option
                   </h2>
               {isLoggedIn && savedAddresses.length > 0 && !showAddAddressForm && (
                 <div className="space-y-3">
@@ -842,6 +936,7 @@ export default function CheckoutPage() {
                                   country: addr.country,
                                   companyName: addr.companyName,
                                 },
+                                companyName: addr.companyName ?? prev.companyName,
                               }));
                             }}
                             className="mt-1 h-4 w-4"
@@ -871,6 +966,7 @@ export default function CheckoutPage() {
                                       country: addr.country,
                                       companyName: addr.companyName,
                                     },
+                                    companyName: addr.companyName ?? prev.companyName,
                                   }));
                                   setSelectedSavedAddressId(next.id);
                                 }
@@ -910,6 +1006,25 @@ export default function CheckoutPage() {
                         Cancel
                       </button>
                     )}
+                  </div>
+                  <div>
+                    <label className="mb-1 block text-sm font-medium text-neutral-700">
+                      Company name
+                    </label>
+                    <input
+                      type="text"
+                      value={form.address.companyName ?? form.companyName ?? ""}
+                      onChange={(e) => {
+                        const v = e.target.value;
+                        setForm((prev) => ({
+                          ...prev,
+                          companyName: v,
+                          address: { ...prev.address, companyName: v || undefined },
+                        }));
+                      }}
+                      className="w-full rounded border border-neutral-300 px-3 py-2 text-sm"
+                      placeholder="Optional"
+                    />
                   </div>
                   <div>
                     <label className="mb-1 block text-sm font-medium text-neutral-700">
@@ -986,7 +1101,7 @@ export default function CheckoutPage() {
                     </label>
                     <input
                       type="text"
-                      value="England"
+                      value="United Kingdom"
                       readOnly
                       className="w-full rounded border border-neutral-300 bg-neutral-50 px-3 py-2 text-sm text-neutral-600"
                     />
@@ -1068,7 +1183,12 @@ export default function CheckoutPage() {
                       <div>
                         <p className="font-medium text-neutral-900">Economy</p>
                         <p className="text-sm text-neutral-600">
-                          Standard delivery
+                          Delivered on or before{" "}
+                          {formatDeliveryDate(
+                            new Date(),
+                            DELIVERY_DAYS.economy
+                          )}{" "}
+                          · {DELIVERY_DAY_RANGE.economy}
                         </p>
                       </div>
                     </div>
@@ -1098,7 +1218,12 @@ export default function CheckoutPage() {
                       <div>
                         <p className="font-medium text-neutral-900">Standard</p>
                         <p className="text-sm text-neutral-600">
-                          Faster delivery
+                          Delivered on or before{" "}
+                          {formatDeliveryDate(
+                            new Date(),
+                            DELIVERY_DAYS.standard
+                          )}{" "}
+                          · {DELIVERY_DAY_RANGE.standard}
                         </p>
                       </div>
                     </div>
@@ -1126,22 +1251,19 @@ export default function CheckoutPage() {
                 </p>
               )}
               <div className="flex gap-4 pt-4">
-                {isLoggedIn ? (
-                  <Link
-                    href="/basket"
-                    className="rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50"
-                  >
-                    Back to basket
-                  </Link>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => setStep(1)}
-                    className="rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50"
-                  >
-                    Back
-                  </button>
-                )}
+                <Link
+                  href="/basket"
+                  className="rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50"
+                >
+                  Back to basket
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => setStep(1)}
+                  className="rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50"
+                >
+                  Back
+                </button>
                 <button
                   type="submit"
                   className="rounded bg-green-600 px-6 py-2 font-semibold text-white hover:bg-green-700 disabled:opacity-50"

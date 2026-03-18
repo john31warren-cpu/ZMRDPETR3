@@ -12,6 +12,7 @@ export type OrderLineItem = {
 export type OrderSummary = {
   id: string;
   stripe_session_id: string;
+  order_number: number | null;
   created_at: string;
   status: string;
   amount_total: number;
@@ -51,7 +52,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
   }
 
   const selectCols =
-    "id, stripe_session_id, created_at, status, amount_total, currency, line_items, shipping_address, customer_email, c2o_order_id, tracking_url";
+    "id, stripe_session_id, order_number, created_at, status, amount_total, currency, line_items, shipping_address, customer_email, c2o_order_id, tracking_url";
 
   const byEmailRes = await supabase
     .from("stripe_orders")
@@ -97,6 +98,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
   const items: OrderSummary[] = (orders ?? []).map((o) => ({
     id: o.id,
     stripe_session_id: o.stripe_session_id,
+    order_number: o.order_number ?? null,
     created_at: o.created_at,
     status: o.status,
     amount_total: o.amount_total,

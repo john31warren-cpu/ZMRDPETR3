@@ -325,10 +325,8 @@ export function ProductEditorClient() {
   const hasPrint = allowedCustomisations.some(
     (v) => v === "print" || v === "print_1colour" || v === ""
   );
-  const hasPrint1Colour = allowedCustomisations.includes("print_1colour");
-  const decorationOptions: { type: "print" | "print_1colour" | "embroidery"; label: string }[] = [];
+  const decorationOptions: { type: "print" | "embroidery"; label: string }[] = [];
   if (hasPrint) decorationOptions.push({ type: "print", label: "Print (multi colour)" });
-  if (hasPrint1Colour) decorationOptions.push({ type: "print_1colour", label: "Print (single colour)" });
   if (hasEmbroidery) decorationOptions.push({ type: "embroidery", label: "Embroidery" });
 
   // Product slug from URL for mockup path. Color for mockup is always the base white line-art.

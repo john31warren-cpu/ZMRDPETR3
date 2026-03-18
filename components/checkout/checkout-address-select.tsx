@@ -24,7 +24,7 @@ function toCheckoutAddress(a: SavedAddress): CheckoutAddress {
     line2: a.line2 ?? undefined,
     city: a.city,
     postcode: a.postcode,
-    country: a.country === "GB" || a.country === "United Kingdom" ? "England" : a.country,
+    country: a.country === "GB" || a.country === "England" ? "United Kingdom" : a.country,
     companyName: a.company_name ?? undefined,
   };
 }
@@ -89,7 +89,7 @@ export function useCheckoutAddresses() {
             line2: addr.line2 || undefined,
             city: addr.city,
             postcode: addr.postcode,
-            country: addr.country === "England" || addr.country === "United Kingdom" ? "GB" : addr.country,
+            country: addr.country === "United Kingdom" || addr.country === "England" ? "GB" : addr.country,
             company_name: addr.companyName || undefined,
           }),
         });

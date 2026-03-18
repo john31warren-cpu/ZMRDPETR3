@@ -154,7 +154,7 @@ export function CustomisationsContent({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.2fr_1fr]">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[2fr_1fr]">
         <CustomisationsProductGate
           slot="left"
           product={product}

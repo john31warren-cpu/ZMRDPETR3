@@ -15,6 +15,7 @@ type OrderLineItem = {
 type OrderSummary = {
   id: string;
   stripe_session_id: string;
+  order_number?: number | null;
   created_at: string;
   status: string;
   amount_total: number;

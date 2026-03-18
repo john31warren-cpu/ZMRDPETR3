@@ -24,7 +24,7 @@ export function ProductColorSwatches({
 
   return (
     <div className="flex flex-wrap items-center gap-1.5">
-      {visible.map((c) => {
+      {visible.map((c, i) => {
         const isLight =
           c.hex.toLowerCase() === "#ffffff" ||
           c.hex.toLowerCase() === "#fff" ||
@@ -32,7 +32,7 @@ export function ProductColorSwatches({
             parseInt(c.hex.slice(1), 16) > 0xf0f0f0);
         return (
           <span
-            key={c.name}
+            key={`${c.name}-${c.hex}-${i}`}
             className={`inline-block rounded-full border ${swatchSize} ${
               isLight ? "border-neutral-300" : "border-transparent"
             }`}

@@ -3,8 +3,10 @@ import { NextRequest, NextResponse } from "next/server";
 
 const BUCKET = "design-previews";
 
-type UploadPayload = {
-  previewPng: string;
+/** Max file size – matches UI "Max file size: 200 MB". Configure Supabase Storage limit in Dashboard if needed. */
+const MAX_FILE_BYTES = 200 * 1024 * 1024;
+
+type MetadataPayload = {
   lineId?: string;
   sku?: string;
   slot: string;
@@ -15,36 +17,67 @@ function isNonEmptyString(v: unknown): v is string {
   return typeof v === "string" && v.trim().length > 0;
 }
 
-function decodeBase64ToBuffer(dataUrl: string): Buffer {
-  const base64 = dataUrl.includes(",")
-    ? dataUrl.split(",")[1]
-    : dataUrl;
-  if (!base64) {
-    throw new Error("Invalid base64 data");
+/** Sanitize storage path segment – only allow alphanumeric, hyphen, underscore. */
+function sanitizeStorageId(id: string): string {
+  return id.replace(/[^a-zA-Z0-9_-]/g, "_").replace(/_+/g, "_") || "design";
+}
+
+function toUserFriendlyError(
+  uploadError: { message?: string; error?: string; statusCode?: number }
+): string {
+  const msg = (uploadError.message ?? uploadError.error ?? "").toLowerCase();
+  if (
+    msg.includes("entity too large") ||
+    msg.includes("413") ||
+    msg.includes("exceeded the maximum allowed size") ||
+    uploadError.statusCode === 413
+  ) {
+    return "Image is too large. Reduce dimensions or quality (e.g. 300 DPI) and try again.";
   }
-  return Buffer.from(base64, "base64");
+  if (msg.includes("invalid key") || msg.includes("invalidkey")) {
+    return "Invalid file path. Please try again.";
+  }
+  if (msg.includes("access denied") || msg.includes("403")) {
+    return "Access denied. Check storage settings in Supabase.";
+  }
+  if (msg.includes("bucket not found") || msg.includes("nosuchbucket") || msg.includes("not found")) {
+    return "Storage bucket 'design-previews' does not exist. Create it in Supabase Dashboard.";
+  }
+  return `Failed to upload preview: ${uploadError.message ?? uploadError.error ?? "unknown error"}`;
 }
 
 export async function POST(req: NextRequest): Promise<NextResponse> {
-  let body: UploadPayload;
+  let file: File;
+  let metadata: MetadataPayload;
 
   try {
-    body = await req.json();
+    const formData = await req.formData();
+    const fileField = formData.get("file");
+    const metadataField = formData.get("metadata");
+
+    if (!(fileField instanceof File) || fileField.size === 0) {
+      return NextResponse.json(
+        { error: "File is required" },
+        { status: 400 }
+      );
+    }
+    file = fileField;
+
+    if (typeof metadataField !== "string") {
+      return NextResponse.json(
+        { error: "metadata is required" },
+        { status: 400 }
+      );
+    }
+    metadata = JSON.parse(metadataField) as MetadataPayload;
   } catch {
     return NextResponse.json(
-      { error: "Invalid JSON body" },
+      { error: "Invalid form data" },
       { status: 400 }
     );
   }
 
-  const { previewPng, lineId, sku, slot, buildState } = body ?? {};
-
-  if (!isNonEmptyString(previewPng)) {
-    return NextResponse.json(
-      { error: "previewPng is required" },
-      { status: 400 }
-    );
-  }
+  const { lineId, sku, slot, buildState } = metadata ?? {};
 
   if (!isNonEmptyString(lineId) && !isNonEmptyString(sku)) {
     return NextResponse.json(
@@ -63,21 +96,33 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
 
   const slotNum = Number.parseInt(slot, 10);
 
-  let buffer: Buffer;
-  try {
-    buffer = decodeBase64ToBuffer(previewPng);
-  } catch {
+  const buffer = Buffer.from(await file.arrayBuffer());
+
+  if (buffer.length > MAX_FILE_BYTES) {
     return NextResponse.json(
-      { error: "Invalid base64 previewPng" },
-      { status: 400 }
+      {
+        error:
+          "Image is too large. Reduce dimensions or quality (e.g. 300 DPI) and try again.",
+      },
+      { status: 413 }
     );
   }
 
   const supabase = getServerSupabase();
 
   const fileId = crypto.randomUUID();
-  const storageId = (lineId ?? sku ?? "").trim();
+  const rawStorageId = (lineId ?? sku ?? "").trim();
+  const storageId = sanitizeStorageId(rawStorageId || "design");
   const storagePath = `${storageId}/${fileId}.png`;
+
+  const isBucketNotFound = (err: { message?: string }) => {
+    const m = (err.message ?? "").toLowerCase();
+    return (
+      m.includes("bucket not found") ||
+      m.includes("nosuchbucket") ||
+      m.includes("not found")
+    );
+  };
 
   try {
     const { error: uploadError } = await supabase.storage
@@ -88,7 +133,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       });
 
     if (uploadError) {
-      if (uploadError.message?.includes("Bucket not found")) {
+      if (isBucketNotFound(uploadError)) {
         const { error: createError } = await supabase.storage.createBucket(
           BUCKET,
           { public: true }
@@ -96,7 +141,9 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         if (createError) {
           console.error("[upload-preview] create bucket error:", createError);
           return NextResponse.json(
-            { error: "Storage bucket not available. Create 'design-previews' in Supabase Dashboard." },
+            {
+              error: toUserFriendlyError(createError as { message?: string }),
+            },
             { status: 500 }
           );
         }
@@ -109,14 +156,22 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         if (retryError) {
           console.error("[upload-preview] upload retry error:", retryError);
           return NextResponse.json(
-            { error: "Failed to upload preview" },
+            {
+              error: toUserFriendlyError(
+                retryError as { message?: string; error?: string; statusCode?: number }
+              ),
+            },
             { status: 500 }
           );
         }
       } else {
         console.error("[upload-preview] upload error:", uploadError);
         return NextResponse.json(
-          { error: "Failed to upload preview" },
+          {
+            error: toUserFriendlyError(
+              uploadError as { message?: string; error?: string; statusCode?: number }
+            ),
+          },
           { status: 500 }
         );
       }

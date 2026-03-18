@@ -9,10 +9,12 @@ import {
 } from "@heroicons/react/24/outline";
 import { PhotoIcon } from "@heroicons/react/24/solid";
 import {
+  dataUrlToBlob,
   getCroppedCanvas,
   getImageQualityAtWidth,
   getOptimalWidthForDpi,
   padImageToSquare,
+  resizeDataUrlToFitMaxBytes,
   rotateImageDataUrl,
   urlToDataUrl,
 } from "lib/editor/crop-utils";
@@ -244,16 +246,21 @@ export function EditorBuildWizard({
     }
     if (previewPngUrl) {
       urlToDataUrl(previewPngUrl)
-        .then((dataUrl) => {
+        .then(async (dataUrl) => {
+          const base64Part = dataUrl.includes(",") ? dataUrl.split(",")[1] ?? "" : dataUrl;
+          const resized =
+            (base64Part.length * 3) / 4 > 4 * 1024 * 1024
+              ? await resizeDataUrlToFitMaxBytes(dataUrl, 4 * 1024 * 1024)
+              : dataUrl;
           if (rotation === 0) {
-            setDisplayDataUrl(dataUrl);
+            setDisplayDataUrl(resized);
             const img = new Image();
             img.onload = () =>
               setImageNaturalSize({ width: img.naturalWidth, height: img.naturalHeight });
-            img.src = dataUrl;
+            img.src = resized;
             return;
           }
-          return rotateImageDataUrl(dataUrl, rotation).then((url) => {
+          return rotateImageDataUrl(resized, rotation).then((url) => {
             setDisplayDataUrl(url);
             const img = new Image();
             img.onload = () =>
@@ -322,7 +329,11 @@ export function EditorBuildWizard({
       if (isPdf) {
         setIsProcessingFile(true);
         try {
-          const dataUrl = await pdfFirstPageToDataUrl(file);
+          let dataUrl = await pdfFirstPageToDataUrl(file);
+          const base64Part = dataUrl.includes(",") ? dataUrl.split(",")[1] ?? "" : dataUrl;
+          if ((base64Part.length * 3) / 4 > 4 * 1024 * 1024) {
+            dataUrl = await resizeDataUrlToFitMaxBytes(dataUrl, 4 * 1024 * 1024);
+          }
           setBuildState((prev) => ({
             ...prev,
             step4: {
@@ -344,8 +355,12 @@ export function EditorBuildWizard({
       }
 
       const reader = new FileReader();
-      reader.onload = () => {
-        const dataUrl = reader.result as string;
+      reader.onload = async () => {
+        let dataUrl = reader.result as string;
+        const base64Part = dataUrl.includes(",") ? dataUrl.split(",")[1] ?? "" : dataUrl;
+        if ((base64Part.length * 3) / 4 > 4 * 1024 * 1024) {
+          dataUrl = await resizeDataUrlToFitMaxBytes(dataUrl, 4 * 1024 * 1024);
+        }
         setBuildState((prev) => ({
           ...prev,
           step4: {
@@ -457,7 +472,11 @@ export function EditorBuildWizard({
         typeof cropSource === "string" && cropSource.startsWith("data:")
           ? cropSource
           : await urlToDataUrl(cropSource);
-      const rotated = await rotateImageDataUrl(dataUrl, -90);
+      let rotated = await rotateImageDataUrl(dataUrl, -90);
+      const base64Part = rotated.includes(",") ? rotated.split(",")[1] ?? "" : rotated;
+      if ((base64Part.length * 3) / 4 > 4 * 1024 * 1024) {
+        rotated = await resizeDataUrlToFitMaxBytes(rotated, 4 * 1024 * 1024);
+      }
       const pw = buildState.step4?.previewPngWidth ?? 0;
       const ph = buildState.step4?.previewPngHeight ?? 0;
       setBuildState((prev) => ({
@@ -488,7 +507,11 @@ export function EditorBuildWizard({
         typeof cropSource === "string" && cropSource.startsWith("data:")
           ? cropSource
           : await urlToDataUrl(cropSource);
-      const rotated = await rotateImageDataUrl(dataUrl, 90);
+      let rotated = await rotateImageDataUrl(dataUrl, 90);
+      const base64Part = rotated.includes(",") ? rotated.split(",")[1] ?? "" : rotated;
+      if ((base64Part.length * 3) / 4 > 4 * 1024 * 1024) {
+        rotated = await resizeDataUrlToFitMaxBytes(rotated, 4 * 1024 * 1024);
+      }
       const pw = buildState.step4?.previewPngWidth ?? 0;
       const ph = buildState.step4?.previewPngHeight ?? 0;
       setBuildState((prev) => ({
@@ -524,7 +547,12 @@ export function EditorBuildWizard({
     const sourceH = paddedCropImage ? paddedCropImage.size : imageNaturalSize?.height ?? 0;
     if (!sourceUrl || !sourceW || !sourceH) return;
 
-    const result = await getCroppedCanvas(sourceUrl, cropToUse, sourceW, sourceH);
+    let result = await getCroppedCanvas(sourceUrl, cropToUse, sourceW, sourceH);
+    // Resize if over 4 MB – prevents "Invalid string length" when state is logged (DevTools, etc.)
+    const base64Part = result.includes(",") ? result.split(",")[1] ?? "" : result;
+    if ((base64Part.length * 3) / 4 > 4 * 1024 * 1024) {
+      result = await resizeDataUrlToFitMaxBytes(result, 4 * 1024 * 1024);
+    }
     const pxW =
       cropToUse.unit === "px"
         ? cropToUse.width
@@ -587,9 +615,6 @@ export function EditorBuildWizard({
   const widthCm = buildState.step5?.widthCm ?? recommendedWidth;
   const scaleRef =
     buildState.step2 === "embroidery" ? maxWidthCm : recommendedWidth;
-  const hasPrint1Colour = (product?.allowedCustomisations ?? []).some(
-    (c) => c?.toLowerCase() === "print_1colour"
-  );
   const designScale = widthCm / scaleRef;
 
   const canOpenStep = (step: number) => {
@@ -617,11 +642,32 @@ export function EditorBuildWizard({
         setSaveLoading(false);
         return;
       }
-      const previewPng = buildState.step4?.previewPng;
+      let previewPng = buildState.step4?.previewPng;
       if (!previewPng) {
         setSaveError("No preview image to save.");
         setSaveLoading(false);
         return;
+      }
+      // Block if over 200 MB (UI limit)
+      const base64Part = previewPng.includes(",") ? previewPng.split(",")[1] ?? previewPng : previewPng;
+      const estimatedBytes = (base64Part.length * 3) / 4;
+      if (estimatedBytes > MAX_FILE_SIZE_BYTES) {
+        setSaveError(
+          "Image is too large. Reduce dimensions or quality (e.g. 300 DPI) and try again."
+        );
+        setSaveLoading(false);
+        return;
+      }
+      // Resize if over 40 MB to stay under Supabase Storage limit
+      if (estimatedBytes > 40 * 1024 * 1024) {
+        try {
+          previewPng = await resizeDataUrlToFitMaxBytes(previewPng, 40 * 1024 * 1024);
+        } catch (e) {
+          console.error("[performSave] resize failed:", e);
+          setSaveError("Failed to prepare image. Please try again.");
+          setSaveLoading(false);
+          return;
+        }
       }
     const step4ForApi = buildState.step4
       ? {
@@ -637,22 +683,29 @@ export function EditorBuildWizard({
       step5: buildState.step5,
     };
     try {
-      const res = await fetch("/api/editor/upload-preview", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          previewPng,
+      const formData = new FormData();
+      formData.append("file", dataUrlToBlob(previewPng), "preview.png");
+      formData.append(
+        "metadata",
+        JSON.stringify({
           lineId: lineIdOrSku,
           sku,
           slot,
           buildState: buildStateForApi,
-        }),
+        })
+      );
+      const res = await fetch("/api/editor/upload-preview", {
+        method: "POST",
+        body: formData,
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setSaveError(
-          (data?.error as string) || "Failed to save. Please try again."
-        );
+        const errMsg =
+          (data?.error as string) ||
+          (res.status === 413
+            ? "Image is too large. Reduce dimensions or quality and try again."
+            : "Failed to save. Please try again.");
+        setSaveError(errMsg);
         setSaveLoading(false);
         return;
       }
@@ -856,43 +909,6 @@ export function EditorBuildWizard({
                           SELECT
                         </span>
                       </button>
-                      {hasPrint1Colour && (
-                        <button
-                          type="button"
-                          onClick={() => handleStep1Select("print_1colour")}
-                          className={`flex flex-col items-center gap-4 rounded-xl border-2 p-6 transition-colors ${
-                            buildState.step2 === "print_1colour"
-                              ? "border-teal-600 bg-teal-50"
-                              : "border-neutral-300 bg-white hover:border-neutral-400"
-                          }`}
-                        >
-                          <div className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-dashed border-neutral-400 bg-neutral-50">
-                            <img
-                              src="/icons/print-drops.png"
-                              alt=""
-                              className="h-10 w-10 object-contain opacity-80"
-                            />
-                          </div>
-                          <span className="text-base font-medium text-neutral-900">
-                            Print (single colour)
-                          </span>
-                          <div className="flex items-center gap-1.5 text-sm text-neutral-600">
-                            <span>Max Width: {maxPrintCm} cm</span>
-                          </div>
-                          <span className="text-sm text-neutral-600">
-                            One colour print, ideal for text or simple logos
-                          </span>
-                          <span
-                            className={`rounded-lg px-5 py-2 text-sm font-medium transition-colors ${
-                              buildState.step2 === "print_1colour"
-                                ? "bg-teal-600 text-white"
-                                : "bg-teal-600 text-white hover:bg-teal-700"
-                            }`}
-                          >
-                            SELECT
-                          </span>
-                        </button>
-                      )}
                       <button
                         type="button"
                         onClick={() => handleStep1Select("embroidery")}

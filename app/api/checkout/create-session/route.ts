@@ -6,6 +6,7 @@ import type { WorkwearCartLine } from "components/cart/workwear-cart-context";
 import { SHIPPING_PRICES } from "lib/checkout/constants";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
+const VAT_RATE = 0.2;
 
 function getLineQuantity(line: WorkwearCartLine): number {
   return Object.values(line.sizeBreakdown).reduce((a, b) => a + b, 0);
@@ -118,11 +119,48 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     quantity: 1,
   });
 
+  // Calculate totals (same logic as checkout order summary)
+  const subtotalProductsPence = lines.reduce(
+    (sum, line) => sum + Math.round(line.unitPrice * getLineQuantity(line) * 100),
+    0
+  );
+  const deliveryPence = shippingAmount;
+  const subtotalExVatPence = subtotalProductsPence + deliveryPence;
+  const vatPence = Math.round(subtotalExVatPence * VAT_RATE);
+  const totalPence = subtotalExVatPence + vatPence;
+
+  // Add VAT as line item so Stripe charges the correct total
+  lineItems.push({
+    price_data: {
+      currency: "gbp",
+      product_data: {
+        name: "VAT (20%)",
+      },
+      unit_amount: vatPence,
+    },
+    quantity: 1,
+  });
+
   const lineIds = lines.map((l) => l.id);
   const customerName = `${customer.firstName.trim()} ${customer.lastName.trim()}`.trim();
 
+  const supabase = getServerSupabase();
+  const { data: orderNumber, error: orderNumErr } = await supabase.rpc("get_next_order_number");
+  if (orderNumErr || orderNumber == null) {
+    console.error("[create-session] get_next_order_number failed:", orderNumErr);
+    return NextResponse.json(
+      { error: "Failed to generate order number" },
+      { status: 500 }
+    );
+  }
+
   const metadata: Record<string, string> = {
+    orderNumber: String(orderNumber),
     lineIds: JSON.stringify(lineIds),
+    subtotalProductsPence: String(subtotalProductsPence),
+    deliveryPence: String(deliveryPence),
+    vatPence: String(vatPence),
+    totalPence: String(totalPence),
     userId: userId?.trim() || "",
     customerName,
     customerEmail: customer.email.trim(),
@@ -186,6 +224,9 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       return_url: `${baseUrl}/checkout/success?session_id={CHECKOUT_SESSION_ID}`,
       line_items: lineItems,
       metadata,
+      wallet_options: {
+        link: { display: "never" },
+      },
     };
     if (stripeCustomerId) {
       sessionParams.customer = stripeCustomerId;
@@ -195,7 +236,6 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
 
     const session = await stripe.checkout.sessions.create(sessionParams);
 
-    const supabase = getServerSupabase();
     const { error: linesError } = await supabase.from("stripe_order_lines").insert(
       lines.map((line) => ({
         stripe_session_id: session.id,

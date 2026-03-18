@@ -41,7 +41,7 @@ type FooterProps = {
   variant?: "default" | "bulk";
 };
 
-export default async function Footer({ variant = "default" }: FooterProps) {
+export default function Footer({ variant = "default" }: FooterProps) {
   const currentYear = new Date().getFullYear();
   const copyrightDate = 2023 + (currentYear > 2023 ? `-${currentYear}` : "");
   const copyrightName = COMPANY_NAME || SITE_NAME || "";
